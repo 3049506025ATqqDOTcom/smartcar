@@ -1,0 +1,2836 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f cc22076a --dep-file=code/PIDLib.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc26xb -D__CPU_TC26XB__ --core=tc1.6.x --fp-model=+float -D__CPU__=tc26xb -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0 -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\code -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Configurations -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Infra -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B\\\\_Reg -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Service -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If\\\\Ccu6If -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\StdIf -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Bsp -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Math -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Asc -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6 -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Timer -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\CStart -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Irq -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Dma -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12 -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\IncrEnc -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Pwm -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiMaster -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Adc -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Std -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Impl -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\DataHandling -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_PinMap -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\zf_common -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\zf_components -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\zf_device -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\libraries\\\\zf_driver -IC:\\\\Users\\\\wu\\\\AURIX-v1.10.40-workspace\\\\smartcar_2.0\\\\user -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2012 -o code/PIDLib.src ../code/PIDLib.c"
+	.compiler_name		"ctc"
+	;source	'../code/PIDLib.c'
+
+	
+$TC16X
+	
+	.sdecl	'.text.PIDLib.constrain_float',code,cluster('constrain_float')
+	.sect	'.text.PIDLib.constrain_float'
+	.align	2
+	
+	.global	constrain_float
+; Function constrain_float
+.L21:
+constrain_float:	.type	func
+	cmp.f	d15,d4,d5
+	extr.u	d15,d15,#0,#1
+.L574:
+	jeq	d15,#0,.L2
+.L575:
+	j	.L3
+.L2:
+	cmp.f	d15,d4,d6
+	jnz.t	d15:2,.L4
+.L576:
+	j	.L5
+.L4:
+	mov	d4,d6
+.L5:
+	mov	d5,d4
+.L3:
+	mov	d2,d5
+	j	.L6
+.L6:
+	ret
+.L119:
+	
+__constrain_float_function_end:
+	.size	constrain_float,__constrain_float_function_end-constrain_float
+.L79:
+	; End of function
+	
+	.sdecl	'.text.PIDLib.PidInit',code,cluster('PidInit')
+	.sect	'.text.PIDLib.PidInit'
+	.align	2
+	
+	.global	PidInit
+; Function PidInit
+.L23:
+PidInit:	.type	func
+	ld.a	a15,[a10]
+.L123:
+	st.a	[a4],a6
+.L163:
+	st.a	[a4]4,a7
+.L164:
+	st.a	[a4]8,a15
+.L165:
+	st.a	[a4]12,a5
+.L166:
+	mov	d15,#0
+.L167:
+	st.w	[a4]16,d15
+.L168:
+	mov	d15,#0
+.L169:
+	st.w	[a4]20,d15
+.L170:
+	mov	d15,#0
+.L171:
+	st.w	[a4]24,d15
+.L172:
+	mov	d15,#0
+.L173:
+	st.w	[a4]28,d15
+.L174:
+	ret
+.L80:
+	
+__PidInit_function_end:
+	.size	PidInit,__PidInit_function_end-PidInit
+.L44:
+	; End of function
+	
+	.sdecl	'.text.PIDLib.DefaultImproveInit',code,cluster('DefaultImproveInit')
+	.sect	'.text.PIDLib.DefaultImproveInit'
+	.align	2
+	
+	.global	DefaultImproveInit
+; Function DefaultImproveInit
+.L25:
+DefaultImproveInit:	.type	func
+	mov	d15,#16384
+	addih	d15,d15,#17948
+.L562:
+	st.w	[a4],d15
+.L563:
+	mov.u	d15,#55050
+	addih	d15,d15,#15395
+.L564:
+	st.w	[a4]4,d15
+.L565:
+	movh	d15,#16256
+.L566:
+	st.w	[a4]8,d15
+.L567:
+	mov	d15,#0
+.L568:
+	st.w	[a4]12,d15
+.L569:
+	mov.aa	a2,a4
+.L124:
+	j	.L7
+.L7:
+	ret
+.L117:
+	
+__DefaultImproveInit_function_end:
+	.size	DefaultImproveInit,__DefaultImproveInit_function_end-DefaultImproveInit
+.L74:
+	; End of function
+	
+	.sdecl	'.text.PIDLib.PidLocCtrl_Classic',code,cluster('PidLocCtrl_Classic')
+	.sect	'.text.PIDLib.PidLocCtrl_Classic'
+	.align	2
+	
+	.global	PidLocCtrl_Classic
+; Function PidLocCtrl_Classic
+.L27:
+PidLocCtrl_Classic:	.type	func
+	mov.aa	a15,a4
+.L128:
+	mov	d8,d4
+.L129:
+	sub.f	d9,d5,d8
+.L130:
+	ld.a	a2,[a15]8
+	ld.a	a4,[a15]8
+.L126:
+	ld.w	d0,[a4]
+.L179:
+	add.f	d0,d0,d9
+	st.w	[a2],d0
+.L180:
+	ld.a	a12,[a15]8
+.L181:
+	ld.a	a2,[a15]8
+.L182:
+	ld.w	d4,[a2]
+.L125:
+	ld.a	a2,[a15]4
+.L183:
+	ld.w	d0,[a2]
+.L184:
+	insn.t	d5,d0:31,d0:31
+.L127:
+	ld.a	a2,[a15]4
+.L185:
+	ld.w	d6,[a2]
+	call	constrain_float
+.L186:
+	st.w	[a12],d2
+.L187:
+	ld.a	a2,[a15]
+.L188:
+	ld.w	d0,[a2]
+.L189:
+	mul.f	d4,d0,d9
+.L190:
+	ld.a	a2,[a15]4
+.L191:
+	ld.w	d5,[a2]4
+.L192:
+	ld.a	a2,[a15]4
+.L193:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L194:
+	st.w	[a15]16,d2
+.L195:
+	ld.a	a2,[a15]
+.L196:
+	ld.w	d15,[a2]4
+.L197:
+	ld.a	a2,[a15]8
+.L198:
+	ld.w	d0,[a2]
+.L199:
+	mul.f	d0,d15,d0
+.L200:
+	ld.a	a2,[a15]
+.L201:
+	ld.w	d15,[a2]12
+.L202:
+	mul.f	d4,d0,d15
+.L203:
+	ld.a	a2,[a15]4
+.L204:
+	ld.w	d5,[a2]4
+.L205:
+	ld.a	a2,[a15]4
+.L206:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L207:
+	st.w	[a15]20,d2
+.L208:
+	ld.a	a2,[a15]
+.L209:
+	ld.w	d0,[a2]8
+.L210:
+	ld.a	a2,[a15]8
+.L211:
+	ld.w	d15,[a2]4
+.L212:
+	sub.f	d15,d9,d15
+.L213:
+	mul.f	d0,d0,d15
+.L214:
+	ld.a	a2,[a15]
+.L215:
+	ld.w	d15,[a2]12
+.L216:
+	div.f	d4,d0,d15
+.L217:
+	ld.a	a2,[a15]4
+.L218:
+	ld.w	d5,[a2]4
+.L219:
+	ld.a	a2,[a15]4
+.L220:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L221:
+	st.w	[a15]24,d2
+.L222:
+	ld.a	a2,[a15]8
+.L223:
+	st.w	[a2]12,d8
+.L224:
+	ld.a	a2,[a15]8
+.L225:
+	st.w	[a2]4,d9
+.L226:
+	ld.w	d15,[a15]16
+.L227:
+	ld.w	d0,[a15]20
+.L228:
+	add.f	d0,d15,d0
+.L229:
+	ld.w	d15,[a15]24
+.L230:
+	add.f	d4,d0,d15
+.L231:
+	ld.a	a2,[a15]4
+.L232:
+	ld.w	d5,[a2]4
+.L233:
+	ld.a	a2,[a15]4
+.L234:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L235:
+	st.w	[a15]28,d2
+.L236:
+	ld.w	d2,[a15]28
+.L237:
+	j	.L8
+.L8:
+	ret
+.L92:
+	
+__PidLocCtrl_Classic_function_end:
+	.size	PidLocCtrl_Classic,__PidLocCtrl_Classic_function_end-PidLocCtrl_Classic
+.L49:
+	; End of function
+	
+	.sdecl	'.text.PIDLib.PidLocCtrl_SplitIntegral',code,cluster('PidLocCtrl_SplitIntegral')
+	.sect	'.text.PIDLib.PidLocCtrl_SplitIntegral'
+	.align	2
+	
+	.global	PidLocCtrl_SplitIntegral
+; Function PidLocCtrl_SplitIntegral
+.L29:
+PidLocCtrl_SplitIntegral:	.type	func
+	mov.aa	a15,a4
+.L134:
+	mov	d8,d4
+.L135:
+	sub.f	d9,d5,d8
+.L136:
+	ld.a	a2,[a15]8
+	ld.a	a4,[a15]8
+.L132:
+	ld.w	d0,[a4]
+.L242:
+	add.f	d0,d0,d9
+	st.w	[a2],d0
+.L243:
+	ld.a	a12,[a15]8
+.L244:
+	ld.a	a2,[a15]8
+.L245:
+	ld.w	d4,[a2]
+.L131:
+	ld.a	a2,[a15]4
+.L246:
+	ld.w	d0,[a2]
+.L247:
+	insn.t	d5,d0:31,d0:31
+.L133:
+	ld.a	a2,[a15]4
+.L248:
+	ld.w	d6,[a2]
+	call	constrain_float
+.L249:
+	st.w	[a12],d2
+.L250:
+	ld.a	a2,[a15]
+.L251:
+	ld.w	d0,[a2]
+.L252:
+	mul.f	d4,d0,d9
+.L253:
+	ld.a	a2,[a15]4
+.L254:
+	ld.w	d5,[a2]4
+.L255:
+	ld.a	a2,[a15]4
+.L256:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L257:
+	st.w	[a15]16,d2
+.L258:
+	insert	d0,d9,#0,#31,#1
+.L259:
+	ld.a	a2,[a15]12
+.L260:
+	ld.w	d1,[a2]
+.L261:
+	cmp.f	d15,d0,d1
+	jnz.t	d15:2,.L9
+.L262:
+	ld.a	a2,[a15]
+.L263:
+	ld.w	d15,[a2]4
+.L264:
+	ld.a	a2,[a15]8
+.L265:
+	ld.w	d0,[a2]
+.L266:
+	mul.f	d0,d15,d0
+.L267:
+	ld.a	a2,[a15]
+.L268:
+	ld.w	d15,[a2]12
+.L269:
+	mul.f	d4,d0,d15
+.L270:
+	ld.a	a2,[a15]4
+.L271:
+	ld.w	d5,[a2]4
+.L272:
+	ld.a	a2,[a15]4
+.L273:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L274:
+	st.w	[a15]20,d2
+.L275:
+	j	.L10
+.L9:
+	mov	d15,#0
+.L276:
+	st.w	[a15]20,d15
+.L10:
+	ld.a	a2,[a15]
+.L277:
+	ld.w	d0,[a2]8
+.L278:
+	ld.a	a2,[a15]8
+.L279:
+	ld.w	d15,[a2]4
+.L280:
+	sub.f	d15,d9,d15
+.L281:
+	mul.f	d0,d0,d15
+.L282:
+	ld.a	a2,[a15]
+.L283:
+	ld.w	d15,[a2]12
+.L284:
+	div.f	d4,d0,d15
+.L285:
+	ld.a	a2,[a15]4
+.L286:
+	ld.w	d5,[a2]4
+.L287:
+	ld.a	a2,[a15]4
+.L288:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L289:
+	st.w	[a15]24,d2
+.L290:
+	ld.a	a2,[a15]8
+.L291:
+	st.w	[a2]12,d8
+.L292:
+	ld.a	a2,[a15]8
+.L293:
+	st.w	[a2]4,d9
+.L294:
+	ld.w	d15,[a15]16
+.L295:
+	ld.w	d0,[a15]20
+.L296:
+	add.f	d0,d15,d0
+.L297:
+	ld.w	d15,[a15]24
+.L298:
+	add.f	d4,d0,d15
+.L299:
+	ld.a	a2,[a15]4
+.L300:
+	ld.w	d5,[a2]4
+.L301:
+	ld.a	a2,[a15]4
+.L302:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L303:
+	st.w	[a15]28,d2
+.L304:
+	ld.w	d2,[a15]28
+.L305:
+	j	.L11
+.L11:
+	ret
+.L97:
+	
+__PidLocCtrl_SplitIntegral_function_end:
+	.size	PidLocCtrl_SplitIntegral,__PidLocCtrl_SplitIntegral_function_end-PidLocCtrl_SplitIntegral
+.L54:
+	; End of function
+	
+	.sdecl	'.text.PIDLib.PidLocCtrl_IncompleteDerivative',code,cluster('PidLocCtrl_IncompleteDerivative')
+	.sect	'.text.PIDLib.PidLocCtrl_IncompleteDerivative'
+	.align	2
+	
+	.global	PidLocCtrl_IncompleteDerivative
+; Function PidLocCtrl_IncompleteDerivative
+.L31:
+PidLocCtrl_IncompleteDerivative:	.type	func
+	mov.aa	a15,a4
+.L140:
+	mov	d8,d4
+.L141:
+	sub.f	d9,d5,d8
+.L142:
+	ld.a	a2,[a15]8
+	ld.a	a4,[a15]8
+.L138:
+	ld.w	d0,[a4]
+.L310:
+	add.f	d0,d0,d9
+	st.w	[a2],d0
+.L311:
+	ld.a	a12,[a15]8
+.L312:
+	ld.a	a2,[a15]8
+.L313:
+	ld.w	d4,[a2]
+.L137:
+	ld.a	a2,[a15]4
+.L314:
+	ld.w	d0,[a2]
+.L315:
+	insn.t	d5,d0:31,d0:31
+.L139:
+	ld.a	a2,[a15]4
+.L316:
+	ld.w	d6,[a2]
+	call	constrain_float
+.L317:
+	st.w	[a12],d2
+.L318:
+	ld.a	a2,[a15]
+.L319:
+	ld.w	d0,[a2]
+.L320:
+	mul.f	d4,d0,d9
+.L321:
+	ld.a	a2,[a15]4
+.L322:
+	ld.w	d5,[a2]4
+.L323:
+	ld.a	a2,[a15]4
+.L324:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L325:
+	st.w	[a15]16,d2
+.L326:
+	ld.a	a2,[a15]
+.L327:
+	ld.w	d15,[a2]4
+.L328:
+	ld.a	a2,[a15]8
+.L329:
+	ld.w	d0,[a2]
+.L330:
+	mul.f	d0,d15,d0
+.L331:
+	ld.a	a2,[a15]
+.L332:
+	ld.w	d15,[a2]12
+.L333:
+	mul.f	d4,d0,d15
+.L334:
+	ld.a	a2,[a15]4
+.L335:
+	ld.w	d5,[a2]4
+.L336:
+	ld.a	a2,[a15]4
+.L337:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L338:
+	st.w	[a15]20,d2
+.L339:
+	ld.a	a2,[a15]
+.L340:
+	ld.w	d0,[a2]8
+.L341:
+	ld.a	a2,[a15]8
+.L342:
+	ld.w	d15,[a2]4
+.L343:
+	sub.f	d15,d9,d15
+.L344:
+	mul.f	d0,d0,d15
+.L345:
+	ld.a	a2,[a15]
+.L346:
+	ld.w	d15,[a2]12
+.L347:
+	div.f	d4,d0,d15
+.L348:
+	ld.a	a2,[a15]4
+.L349:
+	ld.w	d5,[a2]4
+.L350:
+	ld.a	a2,[a15]4
+.L351:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L352:
+	st.w	[a15]24,d2
+.L353:
+	ld.a	a2,[a15]12
+.L354:
+	ld.w	d0,[a2]4
+.L355:
+	ld.w	d1,[a15]24
+.L356:
+	ld.a	a2,[a15]8
+.L357:
+	ld.w	d15,[a2]8
+.L358:
+	sub.f	d1,d1,d15
+.L359:
+	ld.a	a2,[a15]8
+.L360:
+	ld.w	d15,[a2]8
+.L361:
+	madd.f	d15,d15,d0,d1
+.L362:
+	st.w	[a15]24,d15
+.L363:
+	ld.a	a2,[a15]8
+.L364:
+	st.w	[a2]12,d8
+.L365:
+	ld.a	a2,[a15]8
+.L366:
+	st.w	[a2]4,d9
+.L367:
+	ld.a	a2,[a15]8
+.L368:
+	ld.w	d15,[a15]24
+.L369:
+	st.w	[a2]8,d15
+.L370:
+	ld.w	d15,[a15]16
+.L371:
+	ld.w	d0,[a15]20
+.L372:
+	add.f	d0,d15,d0
+.L373:
+	ld.w	d15,[a15]24
+.L374:
+	add.f	d4,d0,d15
+.L375:
+	ld.a	a2,[a15]4
+.L376:
+	ld.w	d5,[a2]4
+.L377:
+	ld.a	a2,[a15]4
+.L378:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L379:
+	st.w	[a15]28,d2
+.L380:
+	ld.w	d2,[a15]28
+.L381:
+	j	.L12
+.L12:
+	ret
+.L102:
+	
+__PidLocCtrl_IncompleteDerivative_function_end:
+	.size	PidLocCtrl_IncompleteDerivative,__PidLocCtrl_IncompleteDerivative_function_end-PidLocCtrl_IncompleteDerivative
+.L59:
+	; End of function
+	
+	.sdecl	'.text.PIDLib.PidLocCtrl_Deadband',code,cluster('PidLocCtrl_Deadband')
+	.sect	'.text.PIDLib.PidLocCtrl_Deadband'
+	.align	2
+	
+	.global	PidLocCtrl_Deadband
+; Function PidLocCtrl_Deadband
+.L33:
+PidLocCtrl_Deadband:	.type	func
+	mov.aa	a15,a4
+.L146:
+	mov	d8,d4
+.L147:
+	sub.f	d9,d5,d8
+.L148:
+	ld.a	a2,[a15]8
+	ld.a	a4,[a15]8
+.L144:
+	ld.w	d0,[a4]
+.L386:
+	add.f	d0,d0,d9
+	st.w	[a2],d0
+.L387:
+	ld.a	a12,[a15]8
+.L388:
+	ld.a	a2,[a15]8
+.L389:
+	ld.w	d4,[a2]
+.L143:
+	ld.a	a2,[a15]4
+.L390:
+	ld.w	d0,[a2]
+.L391:
+	insn.t	d5,d0:31,d0:31
+.L145:
+	ld.a	a2,[a15]4
+.L392:
+	ld.w	d6,[a2]
+	call	constrain_float
+.L393:
+	st.w	[a12],d2
+.L394:
+	ld.a	a2,[a15]
+.L395:
+	ld.w	d0,[a2]
+.L396:
+	mul.f	d4,d0,d9
+.L397:
+	ld.a	a2,[a15]4
+.L398:
+	ld.w	d5,[a2]4
+.L399:
+	ld.a	a2,[a15]4
+.L400:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L401:
+	st.w	[a15]16,d2
+.L402:
+	ld.a	a2,[a15]
+.L403:
+	ld.w	d15,[a2]4
+.L404:
+	ld.a	a2,[a15]8
+.L405:
+	ld.w	d0,[a2]
+.L406:
+	mul.f	d0,d15,d0
+.L407:
+	ld.a	a2,[a15]
+.L408:
+	ld.w	d15,[a2]12
+.L409:
+	mul.f	d4,d0,d15
+.L410:
+	ld.a	a2,[a15]4
+.L411:
+	ld.w	d5,[a2]4
+.L412:
+	ld.a	a2,[a15]4
+.L413:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L414:
+	st.w	[a15]20,d2
+.L415:
+	ld.a	a2,[a15]
+.L416:
+	ld.w	d0,[a2]8
+.L417:
+	ld.a	a2,[a15]8
+.L418:
+	ld.w	d15,[a2]4
+.L419:
+	sub.f	d15,d9,d15
+.L420:
+	mul.f	d0,d0,d15
+.L421:
+	ld.a	a2,[a15]
+.L422:
+	ld.w	d15,[a2]12
+.L423:
+	div.f	d4,d0,d15
+.L424:
+	ld.a	a2,[a15]4
+.L425:
+	ld.w	d5,[a2]4
+.L426:
+	ld.a	a2,[a15]4
+.L427:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L428:
+	st.w	[a15]24,d2
+.L429:
+	insert	d0,d9,#0,#31,#1
+.L430:
+	ld.a	a2,[a15]12
+.L431:
+	ld.w	d15,[a2]12
+.L432:
+	cmp.f	d15,d0,d15
+	extr.u	d15,d15,#0,#1
+.L433:
+	jeq	d15,#0,.L13
+.L434:
+	ld.w	d0,[a15]16
+.L435:
+	ld.a	a2,[a15]12
+.L436:
+	ld.w	d15,[a2]8
+.L437:
+	mul.f	d15,d0,d15
+	st.w	[a15]16,d15
+.L438:
+	ld.w	d0,[a15]20
+.L439:
+	ld.a	a2,[a15]12
+.L440:
+	ld.w	d15,[a2]8
+.L441:
+	mul.f	d15,d0,d15
+	st.w	[a15]20,d15
+.L442:
+	ld.w	d0,[a15]24
+.L443:
+	ld.a	a2,[a15]12
+.L444:
+	ld.w	d15,[a2]8
+.L445:
+	mul.f	d15,d0,d15
+	st.w	[a15]24,d15
+.L13:
+	ld.a	a2,[a15]8
+.L446:
+	st.w	[a2]12,d8
+.L447:
+	ld.a	a2,[a15]8
+.L448:
+	st.w	[a2]4,d9
+.L449:
+	ld.w	d15,[a15]16
+.L450:
+	ld.w	d0,[a15]20
+.L451:
+	add.f	d0,d15,d0
+.L452:
+	ld.w	d15,[a15]24
+.L453:
+	add.f	d4,d0,d15
+.L454:
+	ld.a	a2,[a15]4
+.L455:
+	ld.w	d5,[a2]4
+.L456:
+	ld.a	a2,[a15]4
+.L457:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L458:
+	st.w	[a15]28,d2
+.L459:
+	ld.w	d2,[a15]28
+.L460:
+	j	.L14
+.L14:
+	ret
+.L107:
+	
+__PidLocCtrl_Deadband_function_end:
+	.size	PidLocCtrl_Deadband,__PidLocCtrl_Deadband_function_end-PidLocCtrl_Deadband
+.L64:
+	; End of function
+	
+	.sdecl	'.text.PIDLib.PidLocCtrl_Improve',code,cluster('PidLocCtrl_Improve')
+	.sect	'.text.PIDLib.PidLocCtrl_Improve'
+	.align	2
+	
+	.global	PidLocCtrl_Improve
+; Function PidLocCtrl_Improve
+.L35:
+PidLocCtrl_Improve:	.type	func
+	mov.aa	a15,a4
+.L152:
+	mov	d8,d4
+.L153:
+	sub.f	d9,d5,d8
+.L154:
+	ld.a	a2,[a15]
+.L465:
+	ld.w	d0,[a2]
+.L466:
+	mul.f	d4,d0,d9
+.L149:
+	ld.a	a2,[a15]4
+.L467:
+	ld.w	d5,[a2]4
+.L151:
+	ld.a	a2,[a15]4
+.L468:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L150:
+	st.w	[a15]16,d2
+.L469:
+	insert	d0,d9,#0,#31,#1
+.L470:
+	ld.a	a2,[a15]12
+.L471:
+	ld.w	d1,[a2]
+.L472:
+	cmp.f	d0,d0,d1
+	extr.u	d15,d0,#2,#1
+.L473:
+	jeq	d15,#0,.L15
+.L474:
+	mov	d15,#0
+.L475:
+	st.w	[a15]20,d15
+.L476:
+	ld.a	a2,[a15]8
+.L477:
+	mov	d15,#0
+.L478:
+	st.w	[a2],d15
+.L479:
+	j	.L16
+.L15:
+	insert	d0,d9,#0,#31,#1
+.L480:
+	ld.a	a2,[a15]12
+.L481:
+	ld.w	d15,[a2]12
+.L482:
+	cmp.f	d15,d0,d15
+	jnz.t	d15:0,.L17
+.L483:
+	ld.a	a2,[a15]8
+.L484:
+	ld.a	a4,[a15]
+.L485:
+	ld.w	d15,[a4]12
+.L486:
+	ld.a	a4,[a15]8
+.L487:
+	ld.w	d0,[a4]
+.L488:
+	madd.f	d15,d0,d15,d9
+	st.w	[a2],d15
+.L489:
+	j	.L18
+.L17:
+	ld.a	a2,[a15]8
+.L490:
+	ld.a	a4,[a15]
+.L491:
+	ld.w	d15,[a4]12
+.L492:
+	mul.f	d0,d15,d9
+.L493:
+	ld.a	a4,[a15]12
+.L494:
+	ld.w	d15,[a4]8
+.L495:
+	ld.a	a4,[a15]8
+.L496:
+	ld.w	d1,[a4]
+.L497:
+	madd.f	d15,d1,d0,d15
+	st.w	[a2],d15
+.L18:
+	ld.a	a12,[a15]8
+.L498:
+	ld.a	a2,[a15]8
+.L499:
+	ld.w	d4,[a2]
+.L500:
+	ld.a	a2,[a15]4
+.L501:
+	ld.w	d15,[a2]
+.L502:
+	insn.t	d5,d15:31,d15:31
+.L503:
+	ld.a	a2,[a15]4
+.L504:
+	ld.w	d6,[a2]
+	call	constrain_float
+.L505:
+	st.w	[a12],d2
+.L506:
+	ld.a	a2,[a15]
+.L507:
+	ld.w	d15,[a2]4
+.L508:
+	ld.a	a2,[a15]8
+.L509:
+	ld.w	d0,[a2]
+.L510:
+	mul.f	d4,d15,d0
+.L511:
+	ld.a	a2,[a15]4
+.L512:
+	ld.w	d5,[a2]4
+.L513:
+	ld.a	a2,[a15]4
+.L514:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L515:
+	st.w	[a15]20,d2
+.L16:
+	ld.a	a2,[a15]
+.L516:
+	ld.w	d0,[a2]8
+.L517:
+	ld.a	a2,[a15]8
+.L518:
+	ld.w	d15,[a2]4
+.L519:
+	sub.f	d15,d9,d15
+.L520:
+	mul.f	d0,d0,d15
+.L521:
+	ld.a	a2,[a15]
+.L522:
+	ld.w	d15,[a2]12
+.L523:
+	div.f	d4,d0,d15
+.L524:
+	ld.a	a2,[a15]4
+.L525:
+	ld.w	d5,[a2]4
+.L526:
+	ld.a	a2,[a15]4
+.L527:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L528:
+	st.w	[a15]24,d2
+.L529:
+	ld.a	a2,[a15]12
+.L530:
+	ld.w	d0,[a2]4
+.L531:
+	ld.w	d1,[a15]24
+.L532:
+	ld.a	a2,[a15]8
+.L533:
+	ld.w	d15,[a2]8
+.L534:
+	sub.f	d1,d1,d15
+.L535:
+	ld.a	a2,[a15]8
+.L536:
+	ld.w	d15,[a2]8
+.L537:
+	madd.f	d15,d15,d0,d1
+.L538:
+	st.w	[a15]24,d15
+.L539:
+	ld.a	a2,[a15]8
+.L540:
+	st.w	[a2]12,d8
+.L541:
+	ld.a	a2,[a15]8
+.L542:
+	st.w	[a2]4,d9
+.L543:
+	ld.a	a2,[a15]8
+.L544:
+	ld.w	d15,[a15]24
+.L545:
+	st.w	[a2]8,d15
+.L546:
+	ld.w	d15,[a15]16
+.L547:
+	ld.w	d0,[a15]20
+.L548:
+	add.f	d0,d15,d0
+.L549:
+	ld.w	d15,[a15]24
+.L550:
+	add.f	d4,d0,d15
+.L551:
+	ld.a	a2,[a15]4
+.L552:
+	ld.w	d5,[a2]4
+.L553:
+	ld.a	a2,[a15]4
+.L554:
+	ld.w	d6,[a2]8
+	call	constrain_float
+.L555:
+	st.w	[a15]28,d2
+.L556:
+	ld.w	d2,[a15]28
+.L557:
+	j	.L19
+.L19:
+	ret
+.L112:
+	
+__PidLocCtrl_Improve_function_end:
+	.size	PidLocCtrl_Improve,__PidLocCtrl_Improve_function_end-PidLocCtrl_Improve
+.L69:
+	; End of function
+	
+	.calls	'PidLocCtrl_Classic','constrain_float'
+	.calls	'PidLocCtrl_SplitIntegral','constrain_float'
+	.calls	'PidLocCtrl_IncompleteDerivative','constrain_float'
+	.calls	'PidLocCtrl_Deadband','constrain_float'
+	.calls	'PidLocCtrl_Improve','constrain_float'
+	.calls	'constrain_float','',0
+	.calls	'PidInit','',0
+	.calls	'DefaultImproveInit','',0
+	.calls	'PidLocCtrl_Classic','',0
+	.calls	'PidLocCtrl_SplitIntegral','',0
+	.calls	'PidLocCtrl_IncompleteDerivative','',0
+	.calls	'PidLocCtrl_Deadband','',0
+	.calls	'PidLocCtrl_Improve','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L37:
+	.word	787
+	.half	3
+	.word	.L38
+	.byte	4
+.L36:
+	.byte	1
+	.byte	'../code/PIDLib.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\wu\\AURIX-v1.10.40-workspace\\smartcar_2.0\\Debug\\',0,12,1
+	.word	.L39
+.L91:
+	.byte	2
+	.byte	'float',0,4,4,3
+	.byte	'__fabs',0
+	.word	169
+	.byte	1,1,1,1,4
+	.byte	'd',0
+	.word	169
+	.byte	0,5,1,6,9,16,6
+	.byte	'kp',0
+	.word	169
+	.byte	4,2,35,0,6
+	.byte	'ki',0
+	.word	169
+	.byte	4,2,35,4,6
+	.byte	'kd',0
+	.word	169
+	.byte	4,2,35,8,6
+	.byte	'dt',0
+	.word	169
+	.byte	4,2,35,12,0
+.L85:
+	.byte	7
+	.word	202
+	.byte	5,1,14,9,12,6
+	.byte	'iMax',0
+	.word	169
+	.byte	4,2,35,0,6
+	.byte	'min',0
+	.word	169
+	.byte	4,2,35,4,6
+	.byte	'max',0
+	.word	169
+	.byte	4,2,35,8,0
+.L87:
+	.byte	7
+	.word	261
+	.byte	5,1,21,9,16,6
+	.byte	'integrator',0
+	.word	169
+	.byte	4,2,35,0,6
+	.byte	'last_error',0
+	.word	169
+	.byte	4,2,35,4,6
+	.byte	'last_derivative',0
+	.word	169
+	.byte	4,2,35,8,6
+	.byte	'last_get',0
+	.word	169
+	.byte	4,2,35,12,0
+.L89:
+	.byte	7
+	.word	312
+	.byte	5,1,29,9,16,6
+	.byte	'beta',0
+	.word	169
+	.byte	4,2,35,0,6
+	.byte	'gamma',0
+	.word	169
+	.byte	4,2,35,4,6
+	.byte	'K',0
+	.word	169
+	.byte	4,2,35,8,6
+	.byte	'deadband',0
+	.word	169
+	.byte	4,2,35,12,0
+.L83:
+	.byte	7
+	.word	406
+	.byte	5,1,37,9,32,6
+	.byte	'pidParam',0
+	.word	256
+	.byte	4,2,35,0,6
+	.byte	'pidMax',0
+	.word	307
+	.byte	4,2,35,4,6
+	.byte	'pidVallue',0
+	.word	401
+	.byte	4,2,35,8,6
+	.byte	'pidImprove',0
+	.word	470
+	.byte	4,2,35,12,6
+	.byte	'out_p',0
+	.word	169
+	.byte	4,2,35,16,6
+	.byte	'out_i',0
+	.word	169
+	.byte	4,2,35,20,6
+	.byte	'out_d',0
+	.word	169
+	.byte	4,2,35,24,6
+	.byte	'out',0
+	.word	169
+	.byte	4,2,35,28,0
+.L81:
+	.byte	7
+	.word	475
+	.byte	8,1,7
+	.word	617
+	.byte	9
+	.byte	'__codeptr',0,2,1,1
+	.word	619
+	.byte	2
+	.byte	'int',0,4,5,9
+	.byte	'__intptr_t',0,2,1,1
+	.word	642
+	.byte	2
+	.byte	'unsigned int',0,4,7,9
+	.byte	'__uintptr_t',0,2,1,1
+	.word	668
+	.byte	9
+	.byte	'PidParam',0,1,12,3
+	.word	202
+	.byte	9
+	.byte	'PidMax',0,1,19,3
+	.word	261
+	.byte	9
+	.byte	'PidValue',0,1,27,3
+	.word	312
+	.byte	9
+	.byte	'PidImprove',0,1,35,3
+	.word	406
+	.byte	9
+	.byte	'PidStruct',0,1,48,3
+	.word	475
+	.byte	0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L38:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,46,1,3,8,73,19,54,15,39,12
+	.byte	63,12,60,12,0,0,4,5,0,3,8,73,19,0,0,5,19,1,58,15,59,15,57,15,11,15,0,0,6,13,0,3,8,73,19,11,15,56,9,0,0
+	.byte	7,15,0,73,19,0,0,8,21,0,54,15,0,0,9,22,0,3,8,58,15,59,15,57,15,73,19,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L39:
+	.word	.L156-.L155
+.L155:
+	.half	3
+	.word	.L158-.L157
+.L157:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\code\\pidLib.h',0,0,0,0
+	.byte	'../code/PIDLib.c',0,0,0,0,0
+.L158:
+.L156:
+	.sdecl	'.debug_info',debug,cluster('PidInit')
+	.sect	'.debug_info'
+.L40:
+	.word	290
+	.half	3
+	.word	.L41
+	.byte	4,1
+	.byte	'../code/PIDLib.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\wu\\AURIX-v1.10.40-workspace\\smartcar_2.0\\Debug\\',0,12,1
+	.word	.L43,.L42
+	.byte	2
+	.word	.L36
+	.byte	3
+	.byte	'PidInit',0,1,9,6,1,1,1
+	.word	.L23,.L80,.L22
+	.byte	4
+	.byte	'pid',0,1,9,25
+	.word	.L81,.L82
+	.byte	4
+	.byte	'imp',0,1,9,42
+	.word	.L83,.L84
+	.byte	4
+	.byte	'k',0,1,9,57
+	.word	.L85,.L86
+	.byte	4
+	.byte	'max',0,1,9,68
+	.word	.L87,.L88
+	.byte	4
+	.byte	'val',0,1,9,83
+	.word	.L89,.L90
+	.byte	5
+	.word	.L23,.L80
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('PidInit')
+	.sect	'.debug_abbrev'
+.L41:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('PidInit')
+	.sect	'.debug_line'
+.L42:
+	.word	.L160-.L159
+.L159:
+	.half	3
+	.word	.L162-.L161
+.L161:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/PIDLib.c',0,0,0,0,0
+.L162:
+	.byte	5,6,7,0,5,2
+	.word	.L23
+	.byte	3,8,1,5,19,9
+	.half	.L123-.L23
+	.byte	3,2,1,5,17,9
+	.half	.L163-.L123
+	.byte	3,1,1,5,20,9
+	.half	.L164-.L163
+	.byte	3,1,1,5,21,9
+	.half	.L165-.L164
+	.byte	3,1,1,5,18,9
+	.half	.L166-.L165
+	.byte	3,2,1,5,16,9
+	.half	.L167-.L166
+	.byte	1,5,18,9
+	.half	.L168-.L167
+	.byte	3,1,1,5,16,9
+	.half	.L169-.L168
+	.byte	1,5,18,9
+	.half	.L170-.L169
+	.byte	3,1,1,5,16,9
+	.half	.L171-.L170
+	.byte	1,9
+	.half	.L172-.L171
+	.byte	3,1,1,5,14,9
+	.half	.L173-.L172
+	.byte	1,5,1,9
+	.half	.L174-.L173
+	.byte	3,1,1,7,9
+	.half	.L44-.L174
+	.byte	0,1,1
+.L160:
+	.sdecl	'.debug_ranges',debug,cluster('PidInit')
+	.sect	'.debug_ranges'
+.L43:
+	.word	-1,.L23,0,.L44-.L23,0,0
+	.sdecl	'.debug_info',debug,cluster('PidLocCtrl_Classic')
+	.sect	'.debug_info'
+.L45:
+	.word	294
+	.half	3
+	.word	.L46
+	.byte	4,1
+	.byte	'../code/PIDLib.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\wu\\AURIX-v1.10.40-workspace\\smartcar_2.0\\Debug\\',0,12,1
+	.word	.L48,.L47
+	.byte	2
+	.word	.L36
+	.byte	3
+	.byte	'PidLocCtrl_Classic',0,1,46,7
+	.word	.L91
+	.byte	1,1,1
+	.word	.L27,.L92,.L26
+	.byte	4
+	.byte	'pid',0,1,46,37
+	.word	.L81,.L93
+	.byte	4
+	.byte	'get',0,1,46,48
+	.word	.L91,.L94
+	.byte	4
+	.byte	'set',0,1,46,59
+	.word	.L91,.L95
+	.byte	5
+	.word	.L27,.L92
+	.byte	6
+	.byte	'error',0,1,48,11
+	.word	.L91,.L96
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('PidLocCtrl_Classic')
+	.sect	'.debug_abbrev'
+.L46:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('PidLocCtrl_Classic')
+	.sect	'.debug_line'
+.L47:
+	.word	.L176-.L175
+.L175:
+	.half	3
+	.word	.L178-.L177
+.L177:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/PIDLib.c',0,0,0,0,0
+.L178:
+	.byte	5,7,7,0,5,2
+	.word	.L27
+	.byte	3,45,1,5,23,9
+	.half	.L129-.L27
+	.byte	3,2,1,5,8,9
+	.half	.L130-.L129
+	.byte	3,2,1,5,19,9
+	.half	.L126-.L130
+	.byte	1,5,32,9
+	.half	.L179-.L126
+	.byte	1,5,8,9
+	.half	.L180-.L179
+	.byte	3,3,1,5,53,9
+	.half	.L181-.L180
+	.byte	1,5,64,9
+	.half	.L182-.L181
+	.byte	1,5,82,9
+	.half	.L125-.L182
+	.byte	1,5,90,9
+	.half	.L183-.L125
+	.byte	1,5,78,9
+	.half	.L184-.L183
+	.byte	1,5,101,9
+	.half	.L127-.L184
+	.byte	1,5,109,9
+	.half	.L185-.L127
+	.byte	1,5,32,9
+	.half	.L186-.L185
+	.byte	1,5,39,9
+	.half	.L187-.L186
+	.byte	3,2,1,5,49,9
+	.half	.L188-.L187
+	.byte	1,5,55,9
+	.half	.L189-.L188
+	.byte	1,5,37,9
+	.half	.L190-.L189
+	.byte	3,1,1,5,45,9
+	.half	.L191-.L190
+	.byte	1,5,55,9
+	.half	.L192-.L191
+	.byte	1,5,63,9
+	.half	.L193-.L192
+	.byte	1,5,16,9
+	.half	.L194-.L193
+	.byte	3,127,1,5,39,9
+	.half	.L195-.L194
+	.byte	3,2,1,5,49,9
+	.half	.L196-.L195
+	.byte	1,5,60,9
+	.half	.L197-.L196
+	.byte	1,5,71,9
+	.half	.L198-.L197
+	.byte	1,5,55,9
+	.half	.L199-.L198
+	.byte	1,5,89,9
+	.half	.L200-.L199
+	.byte	1,5,99,9
+	.half	.L201-.L200
+	.byte	1,5,84,9
+	.half	.L202-.L201
+	.byte	1,5,37,9
+	.half	.L203-.L202
+	.byte	3,1,1,5,45,9
+	.half	.L204-.L203
+	.byte	1,5,55,9
+	.half	.L205-.L204
+	.byte	1,5,63,9
+	.half	.L206-.L205
+	.byte	1,5,16,9
+	.half	.L207-.L206
+	.byte	3,127,1,5,39,9
+	.half	.L208-.L207
+	.byte	3,2,1,5,49,9
+	.half	.L209-.L208
+	.byte	1,5,69,9
+	.half	.L210-.L209
+	.byte	1,5,80,9
+	.half	.L211-.L210
+	.byte	1,5,64,9
+	.half	.L212-.L211
+	.byte	1,5,55,9
+	.half	.L213-.L212
+	.byte	1,5,99,9
+	.half	.L214-.L213
+	.byte	1,5,109,9
+	.half	.L215-.L214
+	.byte	1,5,94,9
+	.half	.L216-.L215
+	.byte	1,5,37,9
+	.half	.L217-.L216
+	.byte	3,1,1,5,45,9
+	.half	.L218-.L217
+	.byte	1,5,55,9
+	.half	.L219-.L218
+	.byte	1,5,63,9
+	.half	.L220-.L219
+	.byte	1,5,16,9
+	.half	.L221-.L220
+	.byte	3,127,1,5,8,9
+	.half	.L222-.L221
+	.byte	3,4,1,5,30,9
+	.half	.L223-.L222
+	.byte	1,5,8,9
+	.half	.L224-.L223
+	.byte	3,1,1,5,32,9
+	.half	.L225-.L224
+	.byte	1,5,35,9
+	.half	.L226-.L225
+	.byte	3,2,1,5,48,9
+	.half	.L227-.L226
+	.byte	1,5,43,9
+	.half	.L228-.L227
+	.byte	1,5,61,9
+	.half	.L229-.L228
+	.byte	1,5,56,9
+	.half	.L230-.L229
+	.byte	1,5,35,9
+	.half	.L231-.L230
+	.byte	3,1,1,5,43,9
+	.half	.L232-.L231
+	.byte	1,5,53,9
+	.half	.L233-.L232
+	.byte	1,5,61,9
+	.half	.L234-.L233
+	.byte	1,5,14,9
+	.half	.L235-.L234
+	.byte	3,127,1,5,15,9
+	.half	.L236-.L235
+	.byte	3,3,1,5,5,9
+	.half	.L237-.L236
+	.byte	1,5,1,9
+	.half	.L8-.L237
+	.byte	3,1,1,7,9
+	.half	.L49-.L8
+	.byte	0,1,1
+.L176:
+	.sdecl	'.debug_ranges',debug,cluster('PidLocCtrl_Classic')
+	.sect	'.debug_ranges'
+.L48:
+	.word	-1,.L27,0,.L49-.L27,0,0
+	.sdecl	'.debug_info',debug,cluster('PidLocCtrl_SplitIntegral')
+	.sect	'.debug_info'
+.L50:
+	.word	300
+	.half	3
+	.word	.L51
+	.byte	4,1
+	.byte	'../code/PIDLib.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\wu\\AURIX-v1.10.40-workspace\\smartcar_2.0\\Debug\\',0,12,1
+	.word	.L53,.L52
+	.byte	2
+	.word	.L36
+	.byte	3
+	.byte	'PidLocCtrl_SplitIntegral',0,1,81,7
+	.word	.L91
+	.byte	1,1,1
+	.word	.L29,.L97,.L28
+	.byte	4
+	.byte	'pid',0,1,81,43
+	.word	.L81,.L98
+	.byte	4
+	.byte	'get',0,1,81,54
+	.word	.L91,.L99
+	.byte	4
+	.byte	'set',0,1,81,65
+	.word	.L91,.L100
+	.byte	5
+	.word	.L29,.L97
+	.byte	6
+	.byte	'error',0,1,83,11
+	.word	.L91,.L101
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('PidLocCtrl_SplitIntegral')
+	.sect	'.debug_abbrev'
+.L51:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('PidLocCtrl_SplitIntegral')
+	.sect	'.debug_line'
+.L52:
+	.word	.L239-.L238
+.L238:
+	.half	3
+	.word	.L241-.L240
+.L240:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/PIDLib.c',0,0,0,0,0
+.L241:
+	.byte	5,7,7,0,5,2
+	.word	.L29
+	.byte	3,208,0,1,5,23,9
+	.half	.L135-.L29
+	.byte	3,2,1,5,8,9
+	.half	.L136-.L135
+	.byte	3,2,1,5,19,9
+	.half	.L132-.L136
+	.byte	1,5,32,9
+	.half	.L242-.L132
+	.byte	1,5,8,9
+	.half	.L243-.L242
+	.byte	3,3,1,5,53,9
+	.half	.L244-.L243
+	.byte	1,5,64,9
+	.half	.L245-.L244
+	.byte	1,5,82,9
+	.half	.L131-.L245
+	.byte	1,5,90,9
+	.half	.L246-.L131
+	.byte	1,5,78,9
+	.half	.L247-.L246
+	.byte	1,5,101,9
+	.half	.L133-.L247
+	.byte	1,5,109,9
+	.half	.L248-.L133
+	.byte	1,5,32,9
+	.half	.L249-.L248
+	.byte	1,5,39,9
+	.half	.L250-.L249
+	.byte	3,2,1,5,49,9
+	.half	.L251-.L250
+	.byte	1,5,55,9
+	.half	.L252-.L251
+	.byte	1,5,37,9
+	.half	.L253-.L252
+	.byte	3,1,1,5,45,9
+	.half	.L254-.L253
+	.byte	1,5,55,9
+	.half	.L255-.L254
+	.byte	1,5,63,9
+	.half	.L256-.L255
+	.byte	1,5,16,9
+	.half	.L257-.L256
+	.byte	3,127,1,5,9,9
+	.half	.L258-.L257
+	.byte	3,2,1,5,26,9
+	.half	.L259-.L258
+	.byte	1,5,38,9
+	.half	.L260-.L259
+	.byte	1,5,5,9
+	.half	.L261-.L260
+	.byte	1,5,43,9
+	.half	.L262-.L261
+	.byte	3,6,1,5,53,9
+	.half	.L263-.L262
+	.byte	1,5,64,9
+	.half	.L264-.L263
+	.byte	1,5,75,9
+	.half	.L265-.L264
+	.byte	1,5,59,9
+	.half	.L266-.L265
+	.byte	1,5,93,9
+	.half	.L267-.L266
+	.byte	1,5,103,9
+	.half	.L268-.L267
+	.byte	1,5,88,9
+	.half	.L269-.L268
+	.byte	1,5,41,9
+	.half	.L270-.L269
+	.byte	3,1,1,5,49,9
+	.half	.L271-.L270
+	.byte	1,5,59,9
+	.half	.L272-.L271
+	.byte	1,5,67,9
+	.half	.L273-.L272
+	.byte	1,5,20,9
+	.half	.L274-.L273
+	.byte	3,127,1,5,23,9
+	.half	.L275-.L274
+	.byte	3,124,1,5,22,9
+	.half	.L9-.L275
+	.byte	1,5,20,9
+	.half	.L276-.L9
+	.byte	1,5,39,9
+	.half	.L10-.L276
+	.byte	3,7,1,5,49,9
+	.half	.L277-.L10
+	.byte	1,5,69,9
+	.half	.L278-.L277
+	.byte	1,5,80,9
+	.half	.L279-.L278
+	.byte	1,5,64,9
+	.half	.L280-.L279
+	.byte	1,5,55,9
+	.half	.L281-.L280
+	.byte	1,5,99,9
+	.half	.L282-.L281
+	.byte	1,5,109,9
+	.half	.L283-.L282
+	.byte	1,5,94,9
+	.half	.L284-.L283
+	.byte	1,5,37,9
+	.half	.L285-.L284
+	.byte	3,1,1,5,45,9
+	.half	.L286-.L285
+	.byte	1,5,55,9
+	.half	.L287-.L286
+	.byte	1,5,63,9
+	.half	.L288-.L287
+	.byte	1,5,16,9
+	.half	.L289-.L288
+	.byte	3,127,1,5,8,9
+	.half	.L290-.L289
+	.byte	3,4,1,5,30,9
+	.half	.L291-.L290
+	.byte	1,5,8,9
+	.half	.L292-.L291
+	.byte	3,1,1,5,32,9
+	.half	.L293-.L292
+	.byte	1,5,35,9
+	.half	.L294-.L293
+	.byte	3,2,1,5,48,9
+	.half	.L295-.L294
+	.byte	1,5,43,9
+	.half	.L296-.L295
+	.byte	1,5,61,9
+	.half	.L297-.L296
+	.byte	1,5,56,9
+	.half	.L298-.L297
+	.byte	1,5,35,9
+	.half	.L299-.L298
+	.byte	3,1,1,5,43,9
+	.half	.L300-.L299
+	.byte	1,5,53,9
+	.half	.L301-.L300
+	.byte	1,5,61,9
+	.half	.L302-.L301
+	.byte	1,5,14,9
+	.half	.L303-.L302
+	.byte	3,127,1,5,15,9
+	.half	.L304-.L303
+	.byte	3,3,1,5,5,9
+	.half	.L305-.L304
+	.byte	1,5,1,9
+	.half	.L11-.L305
+	.byte	3,1,1,7,9
+	.half	.L54-.L11
+	.byte	0,1,1
+.L239:
+	.sdecl	'.debug_ranges',debug,cluster('PidLocCtrl_SplitIntegral')
+	.sect	'.debug_ranges'
+.L53:
+	.word	-1,.L29,0,.L54-.L29,0,0
+	.sdecl	'.debug_info',debug,cluster('PidLocCtrl_IncompleteDerivative')
+	.sect	'.debug_info'
+.L55:
+	.word	307
+	.half	3
+	.word	.L56
+	.byte	4,1
+	.byte	'../code/PIDLib.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\wu\\AURIX-v1.10.40-workspace\\smartcar_2.0\\Debug\\',0,12,1
+	.word	.L58,.L57
+	.byte	2
+	.word	.L36
+	.byte	3
+	.byte	'PidLocCtrl_IncompleteDerivative',0,1,123,7
+	.word	.L91
+	.byte	1,1,1
+	.word	.L31,.L102,.L30
+	.byte	4
+	.byte	'pid',0,1,123,50
+	.word	.L81,.L103
+	.byte	4
+	.byte	'get',0,1,123,61
+	.word	.L91,.L104
+	.byte	4
+	.byte	'set',0,1,123,72
+	.word	.L91,.L105
+	.byte	5
+	.word	.L31,.L102
+	.byte	6
+	.byte	'error',0,1,125,11
+	.word	.L91,.L106
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('PidLocCtrl_IncompleteDerivative')
+	.sect	'.debug_abbrev'
+.L56:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('PidLocCtrl_IncompleteDerivative')
+	.sect	'.debug_line'
+.L57:
+	.word	.L307-.L306
+.L306:
+	.half	3
+	.word	.L309-.L308
+.L308:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/PIDLib.c',0,0,0,0,0
+.L309:
+	.byte	5,7,7,0,5,2
+	.word	.L31
+	.byte	3,250,0,1,5,23,9
+	.half	.L141-.L31
+	.byte	3,2,1,5,8,9
+	.half	.L142-.L141
+	.byte	3,2,1,5,19,9
+	.half	.L138-.L142
+	.byte	1,5,32,9
+	.half	.L310-.L138
+	.byte	1,5,8,9
+	.half	.L311-.L310
+	.byte	3,3,1,5,53,9
+	.half	.L312-.L311
+	.byte	1,5,64,9
+	.half	.L313-.L312
+	.byte	1,5,82,9
+	.half	.L137-.L313
+	.byte	1,5,90,9
+	.half	.L314-.L137
+	.byte	1,5,78,9
+	.half	.L315-.L314
+	.byte	1,5,101,9
+	.half	.L139-.L315
+	.byte	1,5,109,9
+	.half	.L316-.L139
+	.byte	1,5,32,9
+	.half	.L317-.L316
+	.byte	1,5,39,9
+	.half	.L318-.L317
+	.byte	3,2,1,5,49,9
+	.half	.L319-.L318
+	.byte	1,5,55,9
+	.half	.L320-.L319
+	.byte	1,5,37,9
+	.half	.L321-.L320
+	.byte	3,1,1,5,45,9
+	.half	.L322-.L321
+	.byte	1,5,55,9
+	.half	.L323-.L322
+	.byte	1,5,63,9
+	.half	.L324-.L323
+	.byte	1,5,16,9
+	.half	.L325-.L324
+	.byte	3,127,1,5,39,9
+	.half	.L326-.L325
+	.byte	3,2,1,5,49,9
+	.half	.L327-.L326
+	.byte	1,5,60,9
+	.half	.L328-.L327
+	.byte	1,5,71,9
+	.half	.L329-.L328
+	.byte	1,5,55,9
+	.half	.L330-.L329
+	.byte	1,5,89,9
+	.half	.L331-.L330
+	.byte	1,5,99,9
+	.half	.L332-.L331
+	.byte	1,5,84,9
+	.half	.L333-.L332
+	.byte	1,5,37,9
+	.half	.L334-.L333
+	.byte	3,1,1,5,45,9
+	.half	.L335-.L334
+	.byte	1,5,55,9
+	.half	.L336-.L335
+	.byte	1,5,63,9
+	.half	.L337-.L336
+	.byte	1,5,16,9
+	.half	.L338-.L337
+	.byte	3,127,1,5,39,9
+	.half	.L339-.L338
+	.byte	3,2,1,5,49,9
+	.half	.L340-.L339
+	.byte	1,5,69,9
+	.half	.L341-.L340
+	.byte	1,5,80,9
+	.half	.L342-.L341
+	.byte	1,5,64,9
+	.half	.L343-.L342
+	.byte	1,5,55,9
+	.half	.L344-.L343
+	.byte	1,5,99,9
+	.half	.L345-.L344
+	.byte	1,5,109,9
+	.half	.L346-.L345
+	.byte	1,5,94,9
+	.half	.L347-.L346
+	.byte	1,5,37,9
+	.half	.L348-.L347
+	.byte	3,1,1,5,45,9
+	.half	.L349-.L348
+	.byte	1,5,55,9
+	.half	.L350-.L349
+	.byte	1,5,63,9
+	.half	.L351-.L350
+	.byte	1,5,16,9
+	.half	.L352-.L351
+	.byte	3,127,1,5,56,9
+	.half	.L353-.L352
+	.byte	3,3,1,5,68,9
+	.half	.L354-.L353
+	.byte	1,5,83,9
+	.half	.L355-.L354
+	.byte	1,5,96,9
+	.half	.L356-.L355
+	.byte	1,5,107,9
+	.half	.L357-.L356
+	.byte	1,5,91,9
+	.half	.L358-.L357
+	.byte	1,5,21,9
+	.half	.L359-.L358
+	.byte	1,5,32,9
+	.half	.L360-.L359
+	.byte	1,5,50,9
+	.half	.L361-.L360
+	.byte	1,5,16,9
+	.half	.L362-.L361
+	.byte	1,5,8,9
+	.half	.L363-.L362
+	.byte	3,2,1,5,30,9
+	.half	.L364-.L363
+	.byte	1,5,8,9
+	.half	.L365-.L364
+	.byte	3,1,1,5,32,9
+	.half	.L366-.L365
+	.byte	1,5,8,9
+	.half	.L367-.L366
+	.byte	3,1,1,5,42,9
+	.half	.L368-.L367
+	.byte	1,5,37,9
+	.half	.L369-.L368
+	.byte	1,5,35,9
+	.half	.L370-.L369
+	.byte	3,2,1,5,48,9
+	.half	.L371-.L370
+	.byte	1,5,43,9
+	.half	.L372-.L371
+	.byte	1,5,61,9
+	.half	.L373-.L372
+	.byte	1,5,56,9
+	.half	.L374-.L373
+	.byte	1,5,35,9
+	.half	.L375-.L374
+	.byte	3,1,1,5,43,9
+	.half	.L376-.L375
+	.byte	1,5,53,9
+	.half	.L377-.L376
+	.byte	1,5,61,9
+	.half	.L378-.L377
+	.byte	1,5,14,9
+	.half	.L379-.L378
+	.byte	3,127,1,5,15,9
+	.half	.L380-.L379
+	.byte	3,3,1,5,5,9
+	.half	.L381-.L380
+	.byte	1,5,1,9
+	.half	.L12-.L381
+	.byte	3,1,1,7,9
+	.half	.L59-.L12
+	.byte	0,1,1
+.L307:
+	.sdecl	'.debug_ranges',debug,cluster('PidLocCtrl_IncompleteDerivative')
+	.sect	'.debug_ranges'
+.L58:
+	.word	-1,.L31,0,.L59-.L31,0,0
+	.sdecl	'.debug_info',debug,cluster('PidLocCtrl_Deadband')
+	.sect	'.debug_info'
+.L60:
+	.word	300
+	.half	3
+	.word	.L61
+	.byte	4,1
+	.byte	'../code/PIDLib.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\wu\\AURIX-v1.10.40-workspace\\smartcar_2.0\\Debug\\',0,12,1
+	.word	.L63,.L62
+	.byte	2
+	.word	.L36
+	.byte	3
+	.byte	'PidLocCtrl_Deadband',0,1,160,1,7
+	.word	.L91
+	.byte	1,1,1
+	.word	.L33,.L107,.L32
+	.byte	4
+	.byte	'pid',0,1,160,1,38
+	.word	.L81,.L108
+	.byte	4
+	.byte	'get',0,1,160,1,49
+	.word	.L91,.L109
+	.byte	4
+	.byte	'set',0,1,160,1,60
+	.word	.L91,.L110
+	.byte	5
+	.word	.L33,.L107
+	.byte	6
+	.byte	'error',0,1,162,1,11
+	.word	.L91,.L111
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('PidLocCtrl_Deadband')
+	.sect	'.debug_abbrev'
+.L61:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('PidLocCtrl_Deadband')
+	.sect	'.debug_line'
+.L62:
+	.word	.L383-.L382
+.L382:
+	.half	3
+	.word	.L385-.L384
+.L384:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/PIDLib.c',0,0,0,0,0
+.L385:
+	.byte	5,7,7,0,5,2
+	.word	.L33
+	.byte	3,159,1,1,5,23,9
+	.half	.L147-.L33
+	.byte	3,2,1,5,8,9
+	.half	.L148-.L147
+	.byte	3,2,1,5,19,9
+	.half	.L144-.L148
+	.byte	1,5,32,9
+	.half	.L386-.L144
+	.byte	1,5,8,9
+	.half	.L387-.L386
+	.byte	3,3,1,5,53,9
+	.half	.L388-.L387
+	.byte	1,5,64,9
+	.half	.L389-.L388
+	.byte	1,5,82,9
+	.half	.L143-.L389
+	.byte	1,5,90,9
+	.half	.L390-.L143
+	.byte	1,5,78,9
+	.half	.L391-.L390
+	.byte	1,5,101,9
+	.half	.L145-.L391
+	.byte	1,5,109,9
+	.half	.L392-.L145
+	.byte	1,5,32,9
+	.half	.L393-.L392
+	.byte	1,5,39,9
+	.half	.L394-.L393
+	.byte	3,2,1,5,49,9
+	.half	.L395-.L394
+	.byte	1,5,55,9
+	.half	.L396-.L395
+	.byte	1,5,37,9
+	.half	.L397-.L396
+	.byte	3,1,1,5,45,9
+	.half	.L398-.L397
+	.byte	1,5,55,9
+	.half	.L399-.L398
+	.byte	1,5,63,9
+	.half	.L400-.L399
+	.byte	1,5,16,9
+	.half	.L401-.L400
+	.byte	3,127,1,5,39,9
+	.half	.L402-.L401
+	.byte	3,2,1,5,49,9
+	.half	.L403-.L402
+	.byte	1,5,60,9
+	.half	.L404-.L403
+	.byte	1,5,71,9
+	.half	.L405-.L404
+	.byte	1,5,55,9
+	.half	.L406-.L405
+	.byte	1,5,89,9
+	.half	.L407-.L406
+	.byte	1,5,99,9
+	.half	.L408-.L407
+	.byte	1,5,84,9
+	.half	.L409-.L408
+	.byte	1,5,37,9
+	.half	.L410-.L409
+	.byte	3,1,1,5,45,9
+	.half	.L411-.L410
+	.byte	1,5,55,9
+	.half	.L412-.L411
+	.byte	1,5,63,9
+	.half	.L413-.L412
+	.byte	1,5,16,9
+	.half	.L414-.L413
+	.byte	3,127,1,5,39,9
+	.half	.L415-.L414
+	.byte	3,2,1,5,49,9
+	.half	.L416-.L415
+	.byte	1,5,69,9
+	.half	.L417-.L416
+	.byte	1,5,80,9
+	.half	.L418-.L417
+	.byte	1,5,64,9
+	.half	.L419-.L418
+	.byte	1,5,55,9
+	.half	.L420-.L419
+	.byte	1,5,99,9
+	.half	.L421-.L420
+	.byte	1,5,109,9
+	.half	.L422-.L421
+	.byte	1,5,94,9
+	.half	.L423-.L422
+	.byte	1,5,37,9
+	.half	.L424-.L423
+	.byte	3,1,1,5,45,9
+	.half	.L425-.L424
+	.byte	1,5,55,9
+	.half	.L426-.L425
+	.byte	1,5,63,9
+	.half	.L427-.L426
+	.byte	1,5,16,9
+	.half	.L428-.L427
+	.byte	3,127,1,5,9,9
+	.half	.L429-.L428
+	.byte	3,3,1,5,26,9
+	.half	.L430-.L429
+	.byte	1,5,38,9
+	.half	.L431-.L430
+	.byte	1,5,21,9
+	.half	.L432-.L431
+	.byte	1,5,5,9
+	.half	.L433-.L432
+	.byte	1,5,12,7,9
+	.half	.L434-.L433
+	.byte	3,2,1,5,26,9
+	.half	.L435-.L434
+	.byte	1,5,38,9
+	.half	.L436-.L435
+	.byte	1,5,20,9
+	.half	.L437-.L436
+	.byte	1,5,12,9
+	.half	.L438-.L437
+	.byte	3,1,1,5,26,9
+	.half	.L439-.L438
+	.byte	1,5,38,9
+	.half	.L440-.L439
+	.byte	1,5,20,9
+	.half	.L441-.L440
+	.byte	1,5,12,9
+	.half	.L442-.L441
+	.byte	3,1,1,5,26,9
+	.half	.L443-.L442
+	.byte	1,5,38,9
+	.half	.L444-.L443
+	.byte	1,5,20,9
+	.half	.L445-.L444
+	.byte	1,5,8,9
+	.half	.L13-.L445
+	.byte	3,3,1,5,30,9
+	.half	.L446-.L13
+	.byte	1,5,8,9
+	.half	.L447-.L446
+	.byte	3,1,1,5,32,9
+	.half	.L448-.L447
+	.byte	1,5,35,9
+	.half	.L449-.L448
+	.byte	3,2,1,5,48,9
+	.half	.L450-.L449
+	.byte	1,5,43,9
+	.half	.L451-.L450
+	.byte	1,5,61,9
+	.half	.L452-.L451
+	.byte	1,5,56,9
+	.half	.L453-.L452
+	.byte	1,5,35,9
+	.half	.L454-.L453
+	.byte	3,1,1,5,43,9
+	.half	.L455-.L454
+	.byte	1,5,53,9
+	.half	.L456-.L455
+	.byte	1,5,61,9
+	.half	.L457-.L456
+	.byte	1,5,14,9
+	.half	.L458-.L457
+	.byte	3,127,1,5,15,9
+	.half	.L459-.L458
+	.byte	3,3,1,5,5,9
+	.half	.L460-.L459
+	.byte	1,5,1,9
+	.half	.L14-.L460
+	.byte	3,1,1,7,9
+	.half	.L64-.L14
+	.byte	0,1,1
+.L383:
+	.sdecl	'.debug_ranges',debug,cluster('PidLocCtrl_Deadband')
+	.sect	'.debug_ranges'
+.L63:
+	.word	-1,.L33,0,.L64-.L33,0,0
+	.sdecl	'.debug_info',debug,cluster('PidLocCtrl_Improve')
+	.sect	'.debug_info'
+.L65:
+	.word	299
+	.half	3
+	.word	.L66
+	.byte	4,1
+	.byte	'../code/PIDLib.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\wu\\AURIX-v1.10.40-workspace\\smartcar_2.0\\Debug\\',0,12,1
+	.word	.L68,.L67
+	.byte	2
+	.word	.L36
+	.byte	3
+	.byte	'PidLocCtrl_Improve',0,1,201,1,7
+	.word	.L91
+	.byte	1,1,1
+	.word	.L35,.L112,.L34
+	.byte	4
+	.byte	'pid',0,1,201,1,37
+	.word	.L81,.L113
+	.byte	4
+	.byte	'get',0,1,201,1,48
+	.word	.L91,.L114
+	.byte	4
+	.byte	'set',0,1,201,1,59
+	.word	.L91,.L115
+	.byte	5
+	.word	.L35,.L112
+	.byte	6
+	.byte	'error',0,1,203,1,11
+	.word	.L91,.L116
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('PidLocCtrl_Improve')
+	.sect	'.debug_abbrev'
+.L66:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('PidLocCtrl_Improve')
+	.sect	'.debug_line'
+.L67:
+	.word	.L462-.L461
+.L461:
+	.half	3
+	.word	.L464-.L463
+.L463:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/PIDLib.c',0,0,0,0,0
+.L464:
+	.byte	5,7,7,0,5,2
+	.word	.L35
+	.byte	3,200,1,1,5,23,9
+	.half	.L153-.L35
+	.byte	3,2,1,5,39,9
+	.half	.L154-.L153
+	.byte	3,1,1,5,49,9
+	.half	.L465-.L154
+	.byte	1,5,55,9
+	.half	.L466-.L465
+	.byte	1,5,37,9
+	.half	.L149-.L466
+	.byte	3,1,1,5,45,9
+	.half	.L467-.L149
+	.byte	1,5,55,9
+	.half	.L151-.L467
+	.byte	1,5,63,9
+	.half	.L468-.L151
+	.byte	1,5,16,9
+	.half	.L150-.L468
+	.byte	3,127,1,5,9,9
+	.half	.L469-.L150
+	.byte	3,2,1,5,26,9
+	.half	.L470-.L469
+	.byte	1,5,38,9
+	.half	.L471-.L470
+	.byte	1,5,21,9
+	.half	.L472-.L471
+	.byte	1,5,5,9
+	.half	.L473-.L472
+	.byte	1,5,22,7,9
+	.half	.L474-.L473
+	.byte	3,2,1,5,20,9
+	.half	.L475-.L474
+	.byte	1,5,12,9
+	.half	.L476-.L475
+	.byte	3,2,1,5,38,9
+	.half	.L477-.L476
+	.byte	1,5,36,9
+	.half	.L478-.L477
+	.byte	1,5,23,9
+	.half	.L479-.L478
+	.byte	3,126,1,5,13,9
+	.half	.L15-.L479
+	.byte	3,7,1,5,30,9
+	.half	.L480-.L15
+	.byte	1,5,42,9
+	.half	.L481-.L480
+	.byte	1,5,9,9
+	.half	.L482-.L481
+	.byte	1,5,16,9
+	.half	.L483-.L482
+	.byte	3,6,1,5,46,9
+	.half	.L484-.L483
+	.byte	1,5,56,9
+	.half	.L485-.L484
+	.byte	1,5,16,9
+	.half	.L486-.L485
+	.byte	1,5,27,9
+	.half	.L487-.L486
+	.byte	1,5,40,9
+	.half	.L488-.L487
+	.byte	1,5,89,9
+	.half	.L489-.L488
+	.byte	3,124,1,5,16,9
+	.half	.L17-.L489
+	.byte	1,5,46,9
+	.half	.L490-.L17
+	.byte	1,5,56,9
+	.half	.L491-.L490
+	.byte	1,5,61,9
+	.half	.L492-.L491
+	.byte	1,5,74,9
+	.half	.L493-.L492
+	.byte	1,5,86,9
+	.half	.L494-.L493
+	.byte	1,5,16,9
+	.half	.L495-.L494
+	.byte	1,5,27,9
+	.half	.L496-.L495
+	.byte	1,5,40,9
+	.half	.L497-.L496
+	.byte	1,5,12,9
+	.half	.L18-.L497
+	.byte	3,8,1,5,57,9
+	.half	.L498-.L18
+	.byte	1,5,68,9
+	.half	.L499-.L498
+	.byte	1,5,86,9
+	.half	.L500-.L499
+	.byte	1,5,94,9
+	.half	.L501-.L500
+	.byte	1,5,82,9
+	.half	.L502-.L501
+	.byte	1,5,105,9
+	.half	.L503-.L502
+	.byte	1,5,113,9
+	.half	.L504-.L503
+	.byte	1,5,36,9
+	.half	.L505-.L504
+	.byte	1,5,43,9
+	.half	.L506-.L505
+	.byte	3,2,1,5,53,9
+	.half	.L507-.L506
+	.byte	1,5,64,9
+	.half	.L508-.L507
+	.byte	1,5,75,9
+	.half	.L509-.L508
+	.byte	1,5,59,9
+	.half	.L510-.L509
+	.byte	1,5,41,9
+	.half	.L511-.L510
+	.byte	3,1,1,5,49,9
+	.half	.L512-.L511
+	.byte	1,5,59,9
+	.half	.L513-.L512
+	.byte	1,5,67,9
+	.half	.L514-.L513
+	.byte	1,5,20,9
+	.half	.L515-.L514
+	.byte	3,127,1,5,39,9
+	.half	.L16-.L515
+	.byte	3,3,1,5,49,9
+	.half	.L516-.L16
+	.byte	1,5,69,9
+	.half	.L517-.L516
+	.byte	1,5,80,9
+	.half	.L518-.L517
+	.byte	1,5,64,9
+	.half	.L519-.L518
+	.byte	1,5,55,9
+	.half	.L520-.L519
+	.byte	1,5,99,9
+	.half	.L521-.L520
+	.byte	1,5,109,9
+	.half	.L522-.L521
+	.byte	1,5,94,9
+	.half	.L523-.L522
+	.byte	1,5,37,9
+	.half	.L524-.L523
+	.byte	3,1,1,5,45,9
+	.half	.L525-.L524
+	.byte	1,5,55,9
+	.half	.L526-.L525
+	.byte	1,5,63,9
+	.half	.L527-.L526
+	.byte	1,5,16,9
+	.half	.L528-.L527
+	.byte	3,127,1,5,56,9
+	.half	.L529-.L528
+	.byte	3,3,1,5,68,9
+	.half	.L530-.L529
+	.byte	1,5,83,9
+	.half	.L531-.L530
+	.byte	1,5,96,9
+	.half	.L532-.L531
+	.byte	1,5,107,9
+	.half	.L533-.L532
+	.byte	1,5,91,9
+	.half	.L534-.L533
+	.byte	1,5,21,9
+	.half	.L535-.L534
+	.byte	1,5,32,9
+	.half	.L536-.L535
+	.byte	1,5,50,9
+	.half	.L537-.L536
+	.byte	1,5,16,9
+	.half	.L538-.L537
+	.byte	1,5,8,9
+	.half	.L539-.L538
+	.byte	3,9,1,5,30,9
+	.half	.L540-.L539
+	.byte	1,5,8,9
+	.half	.L541-.L540
+	.byte	3,1,1,5,32,9
+	.half	.L542-.L541
+	.byte	1,5,8,9
+	.half	.L543-.L542
+	.byte	3,1,1,5,42,9
+	.half	.L544-.L543
+	.byte	1,5,37,9
+	.half	.L545-.L544
+	.byte	1,5,35,9
+	.half	.L546-.L545
+	.byte	3,2,1,5,48,9
+	.half	.L547-.L546
+	.byte	1,5,43,9
+	.half	.L548-.L547
+	.byte	1,5,61,9
+	.half	.L549-.L548
+	.byte	1,5,56,9
+	.half	.L550-.L549
+	.byte	1,5,35,9
+	.half	.L551-.L550
+	.byte	3,1,1,5,43,9
+	.half	.L552-.L551
+	.byte	1,5,53,9
+	.half	.L553-.L552
+	.byte	1,5,61,9
+	.half	.L554-.L553
+	.byte	1,5,14,9
+	.half	.L555-.L554
+	.byte	3,127,1,5,15,9
+	.half	.L556-.L555
+	.byte	3,3,1,5,5,9
+	.half	.L557-.L556
+	.byte	1,5,1,9
+	.half	.L19-.L557
+	.byte	3,1,1,7,9
+	.half	.L69-.L19
+	.byte	0,1,1
+.L462:
+	.sdecl	'.debug_ranges',debug,cluster('PidLocCtrl_Improve')
+	.sect	'.debug_ranges'
+.L68:
+	.word	-1,.L35,0,.L69-.L35,0,0
+	.sdecl	'.debug_info',debug,cluster('DefaultImproveInit')
+	.sect	'.debug_info'
+.L70:
+	.word	250
+	.half	3
+	.word	.L71
+	.byte	4,1
+	.byte	'../code/PIDLib.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\wu\\AURIX-v1.10.40-workspace\\smartcar_2.0\\Debug\\',0,12,1
+	.word	.L73,.L72
+	.byte	2
+	.word	.L36
+	.byte	3
+	.byte	'DefaultImproveInit',0,1,28,13
+	.word	.L83
+	.byte	1,1,1
+	.word	.L25,.L117,.L24
+	.byte	4
+	.byte	'pidImprove',0,1,28,44
+	.word	.L83,.L118
+	.byte	5
+	.word	.L25,.L117
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('DefaultImproveInit')
+	.sect	'.debug_abbrev'
+.L71:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('DefaultImproveInit')
+	.sect	'.debug_line'
+.L72:
+	.word	.L559-.L558
+.L558:
+	.half	3
+	.word	.L561-.L560
+.L560:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/PIDLib.c',0,0,0,0,0
+.L561:
+	.byte	5,24,7,0,5,2
+	.word	.L25
+	.byte	3,29,1,5,22,9
+	.half	.L562-.L25
+	.byte	1,5,25,9
+	.half	.L563-.L562
+	.byte	3,1,1,5,23,9
+	.half	.L564-.L563
+	.byte	1,5,21,9
+	.half	.L565-.L564
+	.byte	3,1,1,5,19,9
+	.half	.L566-.L565
+	.byte	1,5,28,9
+	.half	.L567-.L566
+	.byte	3,1,1,5,26,9
+	.half	.L568-.L567
+	.byte	1,5,5,9
+	.half	.L569-.L568
+	.byte	3,1,1,5,1,9
+	.half	.L7-.L569
+	.byte	3,1,1,7,9
+	.half	.L74-.L7
+	.byte	0,1,1
+.L559:
+	.sdecl	'.debug_ranges',debug,cluster('DefaultImproveInit')
+	.sect	'.debug_ranges'
+.L73:
+	.word	-1,.L25,0,.L74-.L25,0,0
+	.sdecl	'.debug_info',debug,cluster('constrain_float')
+	.sect	'.debug_info'
+.L75:
+	.word	273
+	.half	3
+	.word	.L76
+	.byte	4,1
+	.byte	'../code/PIDLib.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\wu\\AURIX-v1.10.40-workspace\\smartcar_2.0\\Debug\\',0,12,1
+	.word	.L78,.L77
+	.byte	2
+	.word	.L36
+	.byte	3
+	.byte	'constrain_float',0,1,4,7
+	.word	.L91
+	.byte	1,1,1
+	.word	.L21,.L119,.L20
+	.byte	4
+	.byte	'amt',0,1,4,29
+	.word	.L91,.L120
+	.byte	4
+	.byte	'low',0,1,4,40
+	.word	.L91,.L121
+	.byte	4
+	.byte	'high',0,1,4,51
+	.word	.L91,.L122
+	.byte	5
+	.word	.L21,.L119
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('constrain_float')
+	.sect	'.debug_abbrev'
+.L76:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('constrain_float')
+	.sect	'.debug_line'
+.L77:
+	.word	.L571-.L570
+.L570:
+	.half	3
+	.word	.L573-.L572
+.L572:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/PIDLib.c',0,0,0,0,0
+.L573:
+	.byte	5,19,7,0,5,2
+	.word	.L21
+	.byte	3,5,1,5,13,9
+	.half	.L574-.L21
+	.byte	1,5,35,7,9
+	.half	.L575-.L574
+	.byte	1,5,38,9
+	.half	.L2-.L575
+	.byte	1,5,62,9
+	.half	.L576-.L2
+	.byte	1,5,53,9
+	.half	.L4-.L576
+	.byte	1,5,27,9
+	.half	.L5-.L4
+	.byte	1,5,5,9
+	.half	.L3-.L5
+	.byte	1,5,1,9
+	.half	.L6-.L3
+	.byte	3,1,1,7,9
+	.half	.L79-.L6
+	.byte	0,1,1
+.L571:
+	.sdecl	'.debug_ranges',debug,cluster('constrain_float')
+	.sect	'.debug_ranges'
+.L78:
+	.word	-1,.L21,0,.L79-.L21,0,0
+	.sdecl	'.debug_loc',debug,cluster('DefaultImproveInit')
+	.sect	'.debug_loc'
+.L24:
+	.word	-1,.L25,0,.L117-.L25
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L118:
+	.word	-1,.L25,0,.L117-.L25
+	.half	1
+	.byte	100
+	.word	.L124-.L25,.L117-.L25
+	.half	1
+	.byte	98
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('PidInit')
+	.sect	'.debug_loc'
+.L22:
+	.word	-1,.L23,0,.L80-.L23
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L84:
+	.word	-1,.L23,0,.L80-.L23
+	.half	1
+	.byte	101
+	.word	0,0
+.L86:
+	.word	-1,.L23,0,.L80-.L23
+	.half	1
+	.byte	102
+	.word	0,0
+.L88:
+	.word	-1,.L23,0,.L80-.L23
+	.half	1
+	.byte	103
+	.word	0,0
+.L82:
+	.word	-1,.L23,0,.L80-.L23
+	.half	1
+	.byte	100
+	.word	0,0
+.L90:
+	.word	-1,.L23,0,.L80-.L23
+	.half	2
+	.byte	145,0
+	.word	0,.L80-.L23
+	.half	2
+	.byte	145,0
+	.word	.L123-.L23,.L80-.L23
+	.half	1
+	.byte	111
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('PidLocCtrl_Classic')
+	.sect	'.debug_loc'
+.L26:
+	.word	-1,.L27,0,.L92-.L27
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L96:
+	.word	-1,.L27,.L130-.L27,.L92-.L27
+	.half	1
+	.byte	89
+	.word	0,0
+.L94:
+	.word	-1,.L27,0,.L125-.L27
+	.half	1
+	.byte	84
+	.word	.L129-.L27,.L92-.L27
+	.half	1
+	.byte	88
+	.word	0,0
+.L93:
+	.word	-1,.L27,0,.L126-.L27
+	.half	1
+	.byte	100
+	.word	.L128-.L27,.L92-.L27
+	.half	1
+	.byte	111
+	.word	0,0
+.L95:
+	.word	-1,.L27,0,.L127-.L27
+	.half	1
+	.byte	85
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('PidLocCtrl_Deadband')
+	.sect	'.debug_loc'
+.L32:
+	.word	-1,.L33,0,.L107-.L33
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L111:
+	.word	-1,.L33,.L148-.L33,.L107-.L33
+	.half	1
+	.byte	89
+	.word	0,0
+.L109:
+	.word	-1,.L33,0,.L143-.L33
+	.half	1
+	.byte	84
+	.word	.L147-.L33,.L107-.L33
+	.half	1
+	.byte	88
+	.word	0,0
+.L108:
+	.word	-1,.L33,0,.L144-.L33
+	.half	1
+	.byte	100
+	.word	.L146-.L33,.L107-.L33
+	.half	1
+	.byte	111
+	.word	0,0
+.L110:
+	.word	-1,.L33,0,.L145-.L33
+	.half	1
+	.byte	85
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('PidLocCtrl_Improve')
+	.sect	'.debug_loc'
+.L34:
+	.word	-1,.L35,0,.L112-.L35
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L116:
+	.word	-1,.L35,.L154-.L35,.L112-.L35
+	.half	1
+	.byte	89
+	.word	0,0
+.L114:
+	.word	-1,.L35,0,.L149-.L35
+	.half	1
+	.byte	84
+	.word	.L153-.L35,.L112-.L35
+	.half	1
+	.byte	88
+	.word	0,0
+.L113:
+	.word	-1,.L35,0,.L150-.L35
+	.half	1
+	.byte	100
+	.word	.L152-.L35,.L112-.L35
+	.half	1
+	.byte	111
+	.word	0,0
+.L115:
+	.word	-1,.L35,0,.L151-.L35
+	.half	1
+	.byte	85
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('PidLocCtrl_IncompleteDerivative')
+	.sect	'.debug_loc'
+.L30:
+	.word	-1,.L31,0,.L102-.L31
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L106:
+	.word	-1,.L31,.L142-.L31,.L102-.L31
+	.half	1
+	.byte	89
+	.word	0,0
+.L104:
+	.word	-1,.L31,0,.L137-.L31
+	.half	1
+	.byte	84
+	.word	.L141-.L31,.L102-.L31
+	.half	1
+	.byte	88
+	.word	0,0
+.L103:
+	.word	-1,.L31,0,.L138-.L31
+	.half	1
+	.byte	100
+	.word	.L140-.L31,.L102-.L31
+	.half	1
+	.byte	111
+	.word	0,0
+.L105:
+	.word	-1,.L31,0,.L139-.L31
+	.half	1
+	.byte	85
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('PidLocCtrl_SplitIntegral')
+	.sect	'.debug_loc'
+.L28:
+	.word	-1,.L29,0,.L97-.L29
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L101:
+	.word	-1,.L29,.L136-.L29,.L97-.L29
+	.half	1
+	.byte	89
+	.word	0,0
+.L99:
+	.word	-1,.L29,0,.L131-.L29
+	.half	1
+	.byte	84
+	.word	.L135-.L29,.L97-.L29
+	.half	1
+	.byte	88
+	.word	0,0
+.L98:
+	.word	-1,.L29,0,.L132-.L29
+	.half	1
+	.byte	100
+	.word	.L134-.L29,.L97-.L29
+	.half	1
+	.byte	111
+	.word	0,0
+.L100:
+	.word	-1,.L29,0,.L133-.L29
+	.half	1
+	.byte	85
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('constrain_float')
+	.sect	'.debug_loc'
+.L120:
+	.word	-1,.L21,0,.L119-.L21
+	.half	1
+	.byte	84
+	.word	0,0
+.L20:
+	.word	-1,.L21,0,.L119-.L21
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L122:
+	.word	-1,.L21,0,.L119-.L21
+	.half	1
+	.byte	86
+	.word	0,0
+.L121:
+	.word	-1,.L21,0,.L119-.L21
+	.half	1
+	.byte	85
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L577:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('constrain_float')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L577,.L21,.L119-.L21
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('PidInit')
+	.sect	'.debug_frame'
+	.word	16
+	.word	.L577,.L23,.L80-.L23
+	.byte	8,18,8,19
+	.sdecl	'.debug_frame',debug,cluster('DefaultImproveInit')
+	.sect	'.debug_frame'
+	.word	20
+	.word	.L577,.L25,.L117-.L25
+	.byte	8,19,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('PidLocCtrl_Classic')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L577,.L27,.L92-.L27
+	.sdecl	'.debug_frame',debug,cluster('PidLocCtrl_SplitIntegral')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L577,.L29,.L97-.L29
+	.sdecl	'.debug_frame',debug,cluster('PidLocCtrl_IncompleteDerivative')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L577,.L31,.L102-.L31
+	.sdecl	'.debug_frame',debug,cluster('PidLocCtrl_Deadband')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L577,.L33,.L107-.L33
+	.sdecl	'.debug_frame',debug,cluster('PidLocCtrl_Improve')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L577,.L35,.L112-.L35
+	; Module end
