@@ -5,6 +5,15 @@
  *      Author: wu
  */
 #include "motor_control.h"
+#include <math.h>
+
+typedef struct //左右轮引脚存储结构
+{
+    pwm_channel_enum L_pwm;
+    gpio_pin_enum L_dir;
+    pwm_channel_enum R_pwm;
+    gpio_pin_enum R_dir;
+} LRmotors;
 
 static float LRspeedratio = 1.0f;
 
@@ -54,7 +63,10 @@ int motor_duty_limit(int *input)
  */
 float duty_ratio_set(float dutyratio)
 {
-    LRspeedratio = dutyratio;
+    if (dutyratio <= 0){
+        dutyratio = 1;
+    }
+    LRspeedratio = sqrt(dutyratio);
     return LRspeedratio;
 }
 /*
@@ -65,9 +77,7 @@ float duty_ratio_set(float dutyratio)
  */
 void motor_speed(int duty)
 {
-    if (duty <= 0){
-        duty = 1;
-    }
+
     int Lduty = duty * LRspeedratio;
     int Rduty = duty / LRspeedratio;
     pwm_set_duty(motors.L_pwm, motor_duty_limit(&Lduty));
