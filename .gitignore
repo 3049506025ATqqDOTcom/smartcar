@@ -36,6 +36,14 @@
 *.x86_64
 *.hex
 
+# Generated build output
+/Debug/
+/Release/
+*.o
+*.d
+*.elf
+*.map
+
 # Debug files
 *.dSYM/
 *.su
