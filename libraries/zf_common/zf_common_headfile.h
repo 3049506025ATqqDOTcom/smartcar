@@ -122,6 +122,7 @@
 #include "PIDLib.h"
 #include "zf_image_otsu.h"
 #include "motor_control.h"
+#include "servo_control.h"
 //=====================================================用户层======================================================
 
 #endif
