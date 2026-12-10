@@ -33,7 +33,7 @@
 //====================================================User configuration====================================================
 // Set OTSU_BIN_WHITE_VALUE to 1 when the caller expects a 0/1 image instead of a 0/255 image.
 #define OTSU_BIN_BLACK_VALUE        (0)
-#define OTSU_BIN_WHITE_VALUE        (255)
+#define OTSU_BIN_WHITE_VALUE        (1)
 
 // Default polarity used by otsu_binary_image() / otsu_binary_image_roi().
 // Set to 1 when dark pixels should be white in the output array.

@@ -8,6 +8,7 @@
 #ifndef USER_SERVO_CONTROL_H_
 #define USER_SERVO_CONTROL_H_
 
+#include "zf_common_typedef.h"
 #include "zf_driver_pwm.h"  // defines pwm_channel_enum
 #include "PIDLib.h"
 
