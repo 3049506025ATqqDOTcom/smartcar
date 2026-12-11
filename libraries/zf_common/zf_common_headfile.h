@@ -123,6 +123,8 @@
 #include "zf_image_otsu.h"
 #include "motor_control.h"
 #include "servo_control.h"
+#include "image_process.h"
+#include "car_control.h"
 //=====================================================用户层======================================================
 
 #endif

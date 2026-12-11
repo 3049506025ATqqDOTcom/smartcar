@@ -46,17 +46,8 @@ int core0_main(void)
     clock_init();                   // 获取时钟频率<务必保留>
     debug_init();                   // 初始化默认调试串口
     // 此处编写用户代码 例如外设初始化代码等
-    //电机初始化
-    gpio_init(P21_3, GPO, 1, GPO_PUSH_PULL);
-    pwm_init(ATOM0_CH0_P21_2,10000,0);//左电机初始化
-    gpio_init(P21_5, GPO, 1, GPO_PUSH_PULL);
-    pwm_init(ATOM0_CH2_P21_4,10000,0);//右电机初始化
-    //舵机初始化，注意不要和电机放在一个ATOM里
-    pwm_init(ATOM1_CH1_P33_9, 50, 780);//舵机初始化 中值780 左极限862 右极限694
-    //摄像头初始化
-    mt9v03x_init();
-    //屏幕初始化
-    ips114_init();
+    //小车初始化
+    car_init();
     //imu660rc初始化
     imu660rc_init(IMU660RC_QUARTERNION_120HZ);
     //编码器初始化

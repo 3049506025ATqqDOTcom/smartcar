@@ -56,7 +56,9 @@ void core1_main(void)
     while (TRUE)
     {
         // 此处编写需要循环执行的代码
-
+        while (mt9v03x_finish_flag){
+            car_image_process();
+        }
 
 
         // 此处编写需要循环执行的代码
