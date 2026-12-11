@@ -9,15 +9,22 @@
 #define CODE_IMAGE_PROCESS_H_
 #include "zf_common_typedef.h"
 #include "zf_device_mt9v03x.h"
+#include "zf_device_ips114.h"
+#include "zf_image_otsu.h"
+#include "zf_common_font.h"
 
 typedef struct
 {
     int left_border[MT9V03X_H];
-    int midline[MT9V03X_H];
+    float midline[MT9V03X_H];
     int right_border[MT9V03X_H];
+    int valid_track_count;
 }track_info;
 
-
-
+void image_init(uint16 exposure_time);
+void otsu_binarization(uint8 dest_image[MT9V03X_H][MT9V03X_W]);
+void mt9v03x_draw_pixel(uint16 x, uint16 y, const uint16 color);
+track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track);
+void track_show(track_info *track);
 
 #endif /* CODE_IMAGE_PROCESS_H_ */
