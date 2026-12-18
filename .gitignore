@@ -58,3 +58,7 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+smartcar_2.0 Debug.launch
+smartcar_2.0 Debug.launch
+
+/.ads/winIDEAWorkspaces/Debug
