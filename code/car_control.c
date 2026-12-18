@@ -35,10 +35,10 @@ float car_image_center_process(void)
     (void)scan_track(bin_image, &track);
     if (car_state_now == normal){
         float midline_sum = 0;
-        for (int i = 0;i < MT9V03X_H; i++){
+        for (int i = MT9V03X_H - 1;i >= MT9V03X_H - track.valid_track_count; i--){
             midline_sum += track.midline[i];
         }
-        target_center = midline_sum / MT9V03X_H;
+        target_center = midline_sum / track.valid_track_count;
 
     }
     track_show(&track);
