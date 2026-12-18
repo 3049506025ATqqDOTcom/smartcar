@@ -46,8 +46,13 @@ int core0_main(void)
     clock_init();                   // 获取时钟频率<务必保留>
     debug_init();                   // 初始化默认调试串口
     // 此处编写用户代码 例如外设初始化代码等
-    //小车初始化
-    car_init();
+    //小车初始化：舵机 PID 参数由 core0 传入 car_init
+    servo_pid_param servo_pid_params;
+    servo_pid_params.kp   = 2.0f;
+    servo_pid_params.ki   = 0.0f;
+    servo_pid_params.kd   = 0.0f;
+    servo_pid_params.imax = 20.0f;
+    car_init(&servo_pid_params);
     //imu660rc初始化
     imu660rc_init(IMU660RC_QUARTERNION_120HZ);
     //编码器初始化
