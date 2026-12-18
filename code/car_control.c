@@ -50,6 +50,11 @@ float car_image_center_process(void)
  */
 void car_control(void)
 {
-    motor_speed(2000);
+    if (car_state_now == out){
+        motor_speed(0);
+    }else{
+        motor_speed(2000);
+    }
+
     servo_control(target_center);
 }

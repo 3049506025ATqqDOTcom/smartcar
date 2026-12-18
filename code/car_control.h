@@ -27,6 +27,7 @@ typedef enum
     normal,//正常
     cross, //十字
     ring, //环岛
+    out, //赛道外
 
 }car_state;
 
