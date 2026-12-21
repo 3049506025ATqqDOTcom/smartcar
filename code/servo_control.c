@@ -81,8 +81,8 @@ int servo_set(int servo_duty)
  */
 int servo_control(float target_middle)
 {
-    float correction = PidLocCtrl_Classic(&servo_pid, 93.5f, target_middle);
-    int duty = 780 - (int)correction;
+    float correction = PidLocCtrl_Classic(&servo_pid, target_middle, 93.5f);
+    int duty = 780 + (int)correction;
     servo_set((uint32) duty);
     return duty;
 }

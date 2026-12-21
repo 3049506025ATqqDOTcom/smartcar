@@ -22,8 +22,7 @@ void car_init(servo_pid_param *servo_param)
     motor_init(ATOM0_CH0_P21_2, P21_3, ATOM0_CH2_P21_4, P21_5);
     image_init(100);
     pit_ms_init(CCU60_CH0, (uint32)pit_cycle_ms);
-    servo_control_init(servo_param->kp, servo_param->ki, servo_param->kd, pit_cycle_ms, servo_param->imax);
-
+    servo_init(ATOM1_CH1_P33_9);
 }
 
 /*
@@ -56,5 +55,5 @@ void car_control(void)
         motor_speed(2000);
     }
 
-    servo_control(target_center);
+    servo_set(780 - 2 * (target_center - 93.5f));
 }
