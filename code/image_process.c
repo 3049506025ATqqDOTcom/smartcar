@@ -88,36 +88,54 @@ void mt9v03x_draw_pixel(uint16 x, uint16 y, const uint16 color)
 track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track)
 {
     int i, j;
-    int mid = MT9V03X_W / 2;
 
     track->valid_track_count = 0;
 
     for (i = MT9V03X_H - 1; i >= 0 ; i--)
     {
+        int widest_gap = 0;
+
         /* 先给缺省值，避免本行没找到黑边时留下上一帧的随机数据 */
         track->left_border[i]  = 0;
         track->right_border[i] = MT9V03X_W - 1;
 
-        /* 从中间向左扫，找到第一个黑点，取其右侧一列作为左边界 */
-        for (j = mid - 1; j >= 0; j--)
+        /*
+         * Search the whole row for white gaps enclosed by black pixels.
+         * The widest bounded gap is the road interior, even when it is
+         * shifted away from the image center.
+         */
+        for (j = 0; j < MT9V03X_W; )
         {
+            int gap_start;
+            int gap_end;
+            int gap_width;
+
             if (image[i][j] == OTSU_BIN_BLACK_VALUE)
             {
-                track->left_border[i] = j + 1;
-                break;
+                j++;
+                continue;
             }
-        }
-        /* 从中间向右扫，找到第一个黑点，取其左侧一列作为右边界 */
-        for (j = mid; j < MT9V03X_W; j++)
-        {
-            if (image[i][j] == OTSU_BIN_BLACK_VALUE)
+
+            gap_start = j;
+            while (j < MT9V03X_W && image[i][j] != OTSU_BIN_BLACK_VALUE)
             {
-                track->right_border[i] = j - 1;
-                break;
+                j++;
+            }
+            gap_end = j - 1;
+
+            if (gap_start > 0 && j < MT9V03X_W)
+            {
+                gap_width = gap_end - gap_start + 1;
+                if (gap_width > widest_gap)
+                {
+                    widest_gap = gap_width;
+                    track->left_border[i] = gap_start;
+                    track->right_border[i] = gap_end;
+                }
             }
         }
 
-        if (track->left_border[i] < track->right_border[i]){
+        if (widest_gap > 1){
             track->valid_track_count++;
         }
 
