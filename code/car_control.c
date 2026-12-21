@@ -52,7 +52,7 @@ void car_control(void)
     if (car_state_now == out){
         motor_speed(0);
     }else{
-        motor_speed(2000);
+        motor_speed(1500);
     }
 
     servo_set(780 - 2 * (target_center - 93.5f));
