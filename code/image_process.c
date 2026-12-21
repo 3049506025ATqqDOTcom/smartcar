@@ -119,8 +119,6 @@ track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track
 
         if (track->left_border[i] < track->right_border[i]){
             track->valid_track_count++;
-        }else{
-            break;
         }
 
         track->midline[i] = (float)(track->left_border[i] + track->right_border[i]) / 2.0f;

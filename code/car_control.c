@@ -12,6 +12,7 @@ int         pit_cycle_ms = 20;                      // pit中断周期，以毫�
 volatile float target_center = 0.0f;
 uint8       bin_image[MT9V03X_H][MT9V03X_W];
 track_info  track;
+track_spec  track_specs;
 volatile car_state car_state_now = normal;
 
 /*
@@ -23,6 +24,7 @@ void car_init(servo_pid_param *servo_param)
     image_init(100);
     pit_ms_init(CCU60_CH0, (uint32)pit_cycle_ms);
     servo_init(ATOM1_CH1_P33_9);
+    gpio_init(P11_11, GPO, 0, GPO_PUSH_PULL);
 }
 
 /*
@@ -32,6 +34,7 @@ float car_image_center_process(void)
 {
     otsu_binarization(bin_image);
     (void)scan_track(bin_image, &track);
+    border_lost_detect(&track_specs, &track);
     if (car_state_now == normal){
         float midline_sum = 0;
         for (int i = MT9V03X_H - 1;i >= MT9V03X_H - track.valid_track_count; i--){

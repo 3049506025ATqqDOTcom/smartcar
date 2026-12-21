@@ -12,6 +12,7 @@
 #include "servo_control.h"
 #include "motor_control.h"
 #include "image_process.h"
+#include "state_detect.h"
 #include "zf_driver_pit.h"   // CCU60_CH0 / pit_ms_init：car_control.c 单独包含本头文件时也需要
 #include "isr_config.h"
 
