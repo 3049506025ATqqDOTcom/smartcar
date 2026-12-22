@@ -5,6 +5,7 @@
  *      Author: wu
  */
 #include "state_detect.h"
+#include "car_control.h"        // extern bin_image[][] 等整车共享变量（只在本 .c 包含，不构成头文件环）
 
 /*
  * 边界丢失检测
@@ -16,7 +17,7 @@ void border_lost_detect(track_spec *track_spec, track_info *track_info)
     track_spec->right_border_lost = 0;
     boolean last_lost_l = FALSE;
     boolean last_lost_r = FALSE;
-    for (int i = 0; i < MT9V03X_H; i++){
+    for (int i = MT9V03X_H - 1; i > 5; i--){
         if (track_info->left_border[i] == 0){
             if (!last_lost_l){
                 track_spec->left_border_lost++;
@@ -69,4 +70,37 @@ boolean is_zebra_line(const uint8 image[MT9V03X_H][MT9V03X_W], car_state *state,
         *state = zebra_line;                // 写回枚举状态，而不是给指针本身赋值
     }
     return detected;
+}
+/*
+ * 一般状态下的车状态检测
+ */
+car_state state_detect_from_normal(car_state *state, track_spec *track_specs, track_info *track)
+{
+    if(is_zebra_line(bin_image, state, 115, 8)){//斑马线是起点和终点线
+        *state = zebra_line;
+        return zebra_line;
+    }
+    border_lost_detect(track_specs, track);
+    if (is_road_ahead(track_specs, track, 110)){
+        if (track_specs->left_border_lost == 1 && track_specs->right_border_lost == 1){
+            *state = cross;
+            return cross;
+        }else if(track_specs->left_border_lost == 2 && track_specs->right_border_lost == 0){
+            *state = ring_prep;
+            return ring_prep;
+        }else{
+            *state = normal;
+            return normal;
+        }
+    }else{
+        if(track_specs->left_border_lost == 1 || track_specs->right_border_lost == 1){
+            *state = turn;
+            return turn;
+        }
+        if (!is_road_ahead(track_specs, track, 1)){
+            *state = out;
+            return out;
+        }
+    }
+    return *state;
 }

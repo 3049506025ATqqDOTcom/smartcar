@@ -19,8 +19,12 @@ typedef enum
 {
     normal,//正常
     cross, //十字
+    ring_prep, //环岛准备
+    before_ring, //进环岛
     ring, //环岛
     zebra_line, //斑马线
+    turn, //转弯
+    curve, //曲线
     out, //赛道外
 
 }car_state;
@@ -36,6 +40,7 @@ typedef struct
 void border_lost_detect(track_spec *track_spec, track_info *track_info);
 boolean is_road_ahead(track_spec *track_specs, track_info *track, int threshold);
 boolean is_zebra_line(const uint8 image[MT9V03X_H][MT9V03X_W], car_state *state, uint8 row, int threshold);
+car_state state_detect_from_normal(car_state *state, track_spec *track_specs, track_info *track);
 
 
 #endif /* CODE_STATE_DETECT_H_ */
