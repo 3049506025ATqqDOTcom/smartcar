@@ -125,6 +125,7 @@
 #include "servo_control.h"
 #include "image_process.h"
 #include "car_control.h"
+#include "buzzer.h"
 //=====================================================用户层======================================================
 
 #endif

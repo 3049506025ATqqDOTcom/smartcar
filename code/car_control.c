@@ -24,7 +24,8 @@ void car_init(servo_pid_param *servo_param)
     image_init(100);
     pit_ms_init(CCU60_CH0, (uint32)pit_cycle_ms);
     servo_init(ATOM1_CH1_P33_9);
-    gpio_init(P11_11, GPO, 0, GPO_PUSH_PULL);
+    //蜂鸣器初始化（非阻塞，之后调用 beep(count, duration) 即可）
+    buzzer_init();
 }
 
 /*

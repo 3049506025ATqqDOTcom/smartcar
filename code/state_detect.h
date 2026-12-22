@@ -11,6 +11,7 @@
 #include "zf_common_typedef.h"
 #include "car_control.h"
 #include "zf_driver_gpio.h"
+#include "buzzer.h"
 
 typedef struct
 {
