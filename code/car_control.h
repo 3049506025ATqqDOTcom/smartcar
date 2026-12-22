@@ -24,14 +24,8 @@ typedef struct
         float kd;
         float imax;
 }servo_pid_param;
-typedef enum
-{
-    normal,//正常
-    cross, //十字
-    ring, //环岛
-    out, //赛道外
-
-}car_state;
+// car_state 枚举已移到 state_detect.h（上面第 15 行包含），
+// 两个头文件不再互相包含。
 
 // 全局变量定义在 car_control.c 中，头文件里只做 extern 声明，
 // 否则每个包含本头文件的 .c 都会定义一份，链接时报重复定义。

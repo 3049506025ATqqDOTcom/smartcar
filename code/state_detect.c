@@ -8,6 +8,7 @@
 
 /*
  * 边界丢失检测
+ * 在track_spec里统计丢失的段数
  */
 void border_lost_detect(track_spec *track_spec, track_info *track_info)
 {
@@ -33,9 +34,39 @@ void border_lost_detect(track_spec *track_spec, track_info *track_info)
             last_lost_r = FALSE;
         }
     }
-    if (track_spec->right_border_lost != 0){
-        gpio_set_level(P11_11, 1);
+}
+/*
+ * 前方有路检测
+ */
+boolean is_road_ahead(track_spec *track_specs, track_info *track, int threshold)
+{
+    if (track->valid_track_count <= threshold){
+        track_specs->road_ahead = FALSE;
     }else{
-        gpio_set_level(P11_11, 0);
+        track_specs->road_ahead = TRUE;
     }
+    return track_specs->road_ahead;
+}
+/*
+ * 斑马线检测
+ */
+boolean is_zebra_line(const uint8 image[MT9V03X_H][MT9V03X_W], car_state *state, uint8 row, int threshold)
+{
+    int bw_flip_count = 0;
+    boolean detected = FALSE;               // 不要与枚举常量 zebra_line 同名，否则会遮蔽它
+
+    if (row >= MT9V03X_H) return FALSE;
+
+    int last_px_color = image[row][0];      // 用本行第一个像素做基准，避免起点被算成一次跳变
+    for (int i = 1; i < MT9V03X_W; i++){
+        if (image[row][i] != last_px_color){
+            bw_flip_count++;
+        }
+        last_px_color = image[row][i];
+    }
+    if (bw_flip_count >= threshold){
+        detected = TRUE;
+        *state = zebra_line;                // 写回枚举状态，而不是给指针本身赋值
+    }
+    return detected;
 }

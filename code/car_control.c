@@ -35,7 +35,6 @@ float car_image_center_process(void)
 {
     otsu_binarization(bin_image);
     (void)scan_track(bin_image, &track);
-    border_lost_detect(&track_specs, &track);
     if (car_state_now == normal){
         float midline_sum = 0;
         for (int i = MT9V03X_H - 1;i >= MT9V03X_H - track.valid_track_count; i--){

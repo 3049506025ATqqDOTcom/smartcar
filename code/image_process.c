@@ -88,7 +88,7 @@ void mt9v03x_draw_pixel(uint16 x, uint16 y, const uint16 color)
 track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track)
 {
     int i, j;
-
+    boolean track_avaliable = TRUE;
     track->valid_track_count = 0;
 
     for (i = MT9V03X_H - 1; i >= 0 ; i--)
@@ -96,8 +96,8 @@ track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track
         int widest_gap = 0;
 
         /* 先给缺省值，避免本行没找到黑边时留下上一帧的随机数据 */
-        track->left_border[i]  = 0;
-        track->right_border[i] = MT9V03X_W - 1;
+        track->left_border[i]  = 94;
+        track->right_border[i] = 93;
 
         /*
          * Search the whole row for white gaps enclosed by black pixels.
@@ -135,8 +135,10 @@ track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track
             }
         }
 
-        if (widest_gap > 1){
+        if (widest_gap > 1 && track_avaliable){//防止图像上半部分干扰
             track->valid_track_count++;
+        }else{
+            track_avaliable = FALSE;
         }
 
         track->midline[i] = (float)(track->left_border[i] + track->right_border[i]) / 2.0f;
