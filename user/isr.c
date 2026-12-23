@@ -45,6 +45,8 @@ IFX_INTERRUPT(cc60_pit_ch0_isr, 0, CCU6_0_CH0_ISR_PRIORITY)
     interrupt_global_enable(0);                     // 开启中断嵌套
     pit_clear_flag(CCU60_CH0);
     car_control();
+    printf("L:%d, R:%d, angle:%.2f, %.2f, %.2f\n",encoder_get_count (TIM2_ENCODER), encoder_get_count (TIM4_ENCODER), imu660rc_roll, imu660rc_pitch, imu660rc_yaw);
+
 
 
 }
