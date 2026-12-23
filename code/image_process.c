@@ -94,6 +94,7 @@ track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track
     for (i = MT9V03X_H - 1; i >= 0 ; i--)
     {
         int widest_gap = 0;
+        int has_black = 0;
 
         /* 先给缺省值，避免本行没找到黑边时留下上一帧的随机数据 */
         track->left_border[i]  = 0;
@@ -112,6 +113,7 @@ track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track
 
             if (image[i][j] == OTSU_BIN_BLACK_VALUE)
             {
+                has_black = 1;
                 j++;
                 continue;
             }
@@ -123,7 +125,8 @@ track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track
             }
             gap_end = j - 1;
 
-            if (gap_start > 0 && j < MT9V03X_W)
+            /* A road segment may extend beyond the image at either edge. */
+            if (gap_start > 0 || j < MT9V03X_W)
             {
                 gap_width = gap_end - gap_start + 1;
                 if (gap_width > widest_gap)
@@ -135,7 +138,7 @@ track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track
             }
         }
 
-        if (widest_gap > 1){
+        if (widest_gap > 1 || !has_black){
             track->valid_track_count++;
         }
 
