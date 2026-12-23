@@ -96,9 +96,9 @@ track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track
         int widest_gap = 0;
         int has_black = 0;
 
-        /* 先给缺省值，避免本行没找到黑边时留下上一帧的随机数据 */
-        track->left_border[i]  = 0;
-        track->right_border[i] = MT9V03X_W - 1;
+        /* Default to an invalid pair when this row contains no road gap. */
+        track->left_border[i]  = MT9V03X_W / 2;
+        track->right_border[i] = MT9V03X_W / 2 - 1;
 
         /*
          * Search the whole row for white gaps enclosed by black pixels.
@@ -136,6 +136,13 @@ track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track
                     track->right_border[i] = gap_end;
                 }
             }
+        }
+
+        if (!has_black)
+        {
+            /* An all-white row is valid and indicates that both borders are lost. */
+            track->left_border[i] = 0;
+            track->right_border[i] = MT9V03X_W - 1;
         }
 
         if ((widest_gap > 1 || !has_black) && track_avaliable){
