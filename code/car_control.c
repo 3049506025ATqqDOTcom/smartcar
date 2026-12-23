@@ -8,7 +8,7 @@
 
 // 整车共享状态：默认数据段按 LCF_DEFAULT_HOST=LCF_CPU1 落在 dsram1（CPU1 DSPR），
 // 图像处理在 CPU1 上跑最快，CPU0 的 PIT 中断经全局地址也能访问。
-int         pit_cycle_ms = 20;                      // pit中断周期，以毫秒计
+int         pit_cycle_ms = 100;                      // pit中断周期，以毫秒计
 volatile float target_center = 0.0f;
 uint8       bin_image[MT9V03X_H][MT9V03X_W];
 track_info  track;
