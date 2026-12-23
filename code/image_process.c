@@ -5,6 +5,7 @@
  *      Author: wu
  */
 #include "image_process.h"
+#include "state_detect.h"       // specs_show() 需要 track_spec 的完整定义（只在本 .c 包含，不构成头文件环）
 
 /*
  * 图像坐标 -> 屏幕坐标（线性缩放，整数运算）
@@ -169,4 +170,9 @@ void track_show(track_info *track)
         /* midline 是 float，+0.5 再做截断相当于四舍五入 */
         mt9v03x_draw_pixel((uint16)(track->midline[i] + 0.5f), (uint16)i, (uint16)RGB565_GREEN);
     }
+}
+void specs_show(track_spec *specs)
+{
+    ips114_show_int(0, 0, specs->left_border_lost, 2);
+    ips114_show_int(200, 0, specs->right_border_lost, 2);
 }

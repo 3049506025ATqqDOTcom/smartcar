@@ -13,6 +13,7 @@
 #include "zf_driver_gpio.h"
 #include "buzzer.h"
 
+
 // 状态枚举放在本模块（car_control.h 会包含本头文件），避免 state_detect.h 与
 // car_control.h 互相包含造成 car_state 在声明原型时还未定义。
 typedef enum
@@ -29,7 +30,8 @@ typedef enum
 
 }car_state;
 
-typedef struct
+// 带结构体标签，便于 image_process.h 只做前向声明而不必包含本头文件
+typedef struct track_spec
 {
         int left_border_lost;
         int right_border_lost;

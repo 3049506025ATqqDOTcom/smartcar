@@ -45,6 +45,7 @@ float car_image_center_process(void)
 
     }
     track_show(&track);
+    specs_show(&track_specs);
     return target_center;
 }
 
