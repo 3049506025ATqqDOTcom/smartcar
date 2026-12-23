@@ -8,7 +8,7 @@
 
 // 整车共享状态：默认数据段按 LCF_DEFAULT_HOST=LCF_CPU1 落在 dsram1（CPU1 DSPR），
 // 图像处理在 CPU1 上跑最快，CPU0 的 PIT 中断经全局地址也能访问。
-int         pit_cycle_ms = 20;                      // pit中断周期，以毫秒计
+int         pit_cycle_ms = 100;                      // pit中断周期，以毫秒计
 volatile float target_center = 0.0f;
 uint8       bin_image[MT9V03X_H][MT9V03X_W];
 track_info  track;
@@ -24,7 +24,8 @@ void car_init(servo_pid_param *servo_param)
     image_init(100);
     pit_ms_init(CCU60_CH0, (uint32)pit_cycle_ms);
     servo_init(ATOM1_CH1_P33_9);
-    gpio_init(P11_11, GPO, 0, GPO_PUSH_PULL);
+    //蜂鸣器初始化（非阻塞，之后调用 beep(count, duration) 即可）
+    buzzer_init();
 }
 
 /*
@@ -34,8 +35,8 @@ float car_image_center_process(void)
 {
     otsu_binarization(bin_image);
     (void)scan_track(bin_image, &track);
-    border_lost_detect(&track_specs, &track);
     if (car_state_now == normal){
+        state_detect_from_normal(&car_state_now, &track_specs, &track);
         float midline_sum = 0;
         for (int i = MT9V03X_H - 1;i >= MT9V03X_H - track.valid_track_count; i--){
             midline_sum += track.midline[i];
@@ -52,10 +53,10 @@ float car_image_center_process(void)
  */
 void car_control(void)
 {
-    if (car_state_now == out){
-        motor_speed(0);
-    }else{
+    if (car_state_now == normal){
         motor_speed(1500);
+    }else{
+        motor_speed(0);
     }
 
     servo_set(780 - 2 * (target_center - 93.5f));
