@@ -53,10 +53,10 @@ float car_image_center_process(void)
  */
 void car_control(void)
 {
-    if (car_state_now == out){
-        motor_speed(0);
-    }else{
+    if (car_state_now == normal){
         motor_speed(1500);
+    }else{
+        motor_speed(0);
     }
 
     servo_set(780 - 2 * (target_center - 93.5f));
