@@ -17,7 +17,7 @@ void border_lost_detect(track_spec *track_spec, track_info *track_info)
     track_spec->right_border_lost = 0;
     boolean last_lost_l = FALSE;
     boolean last_lost_r = FALSE;
-    for (int i = MT9V03X_H - 1; i > 5; i--){
+    for (int i = MT9V03X_H - 1; i > 10; i--){
         if (track_info->left_border[i] == 0){
             if (!last_lost_l){
                 track_spec->left_border_lost++;
@@ -26,6 +26,8 @@ void border_lost_detect(track_spec *track_spec, track_info *track_info)
         }else{
             last_lost_l = FALSE;
         }
+        // 摄像头最右一列恒为黑线：scan_track() 从中间向右扫时最迟在 j=W-1 命中，
+        // 于是"没找到赛道右边界"实际写成 right_border = j-1 = W-2（不是缺省值 W-1）。
         if (track_info->right_border[i] >= MT9V03X_W - 2){
             if (!last_lost_r){
                 track_spec->right_border_lost++;
