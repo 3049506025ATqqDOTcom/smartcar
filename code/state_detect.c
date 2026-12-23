@@ -26,7 +26,7 @@ void border_lost_detect(track_spec *track_spec, track_info *track_info)
         }else{
             last_lost_l = FALSE;
         }
-        if (track_info->right_border[i] == MT9V03X_W - 2){
+        if (track_info->right_border[i] >= MT9V03X_W - 2){
             if (!last_lost_r){
                 track_spec->right_border_lost++;
             }
