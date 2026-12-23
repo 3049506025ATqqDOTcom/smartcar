@@ -39,8 +39,9 @@ typedef struct
 
 void border_lost_detect(track_spec *track_spec, track_info *track_info);
 boolean is_road_ahead(track_spec *track_specs, track_info *track, int threshold);
-boolean is_zebra_line(const uint8 image[MT9V03X_H][MT9V03X_W], car_state *state, uint8 row, int threshold);
-car_state state_detect_from_normal(car_state *state, track_spec *track_specs, track_info *track);
+// car_state_now 是 volatile（CPU0 中断 / CPU1 主循环共享），状态指针需保留 volatile 限定
+boolean is_zebra_line(const uint8 image[MT9V03X_H][MT9V03X_W], volatile car_state *state, uint8 row, int threshold);
+car_state state_detect_from_normal(volatile car_state *state, track_spec *track_specs, track_info *track);
 
 
 #endif /* CODE_STATE_DETECT_H_ */

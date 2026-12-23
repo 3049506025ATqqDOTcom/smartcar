@@ -51,7 +51,7 @@ boolean is_road_ahead(track_spec *track_specs, track_info *track, int threshold)
 /*
  * 斑马线检测
  */
-boolean is_zebra_line(const uint8 image[MT9V03X_H][MT9V03X_W], car_state *state, uint8 row, int threshold)
+boolean is_zebra_line(const uint8 image[MT9V03X_H][MT9V03X_W], volatile car_state *state, uint8 row, int threshold)
 {
     int bw_flip_count = 0;
     boolean detected = FALSE;               // 不要与枚举常量 zebra_line 同名，否则会遮蔽它
@@ -74,19 +74,22 @@ boolean is_zebra_line(const uint8 image[MT9V03X_H][MT9V03X_W], car_state *state,
 /*
  * 一般状态下的车状态检测
  */
-car_state state_detect_from_normal(car_state *state, track_spec *track_specs, track_info *track)
+car_state state_detect_from_normal(volatile car_state *state, track_spec *track_specs, track_info *track)
 {
     if(is_zebra_line(bin_image, state, 115, 8)){//斑马线是起点和终点线
         *state = zebra_line;
+        beep(5, 100);
         return zebra_line;
     }
     border_lost_detect(track_specs, track);
     if (is_road_ahead(track_specs, track, 110)){
         if (track_specs->left_border_lost == 1 && track_specs->right_border_lost == 1){
             *state = cross;
+            beep(3,100);
             return cross;
         }else if(track_specs->left_border_lost == 2 && track_specs->right_border_lost == 0){
             *state = ring_prep;
+            beep(4,100);
             return ring_prep;
         }else{
             *state = normal;
@@ -95,10 +98,12 @@ car_state state_detect_from_normal(car_state *state, track_spec *track_specs, tr
     }else{
         if(track_specs->left_border_lost == 1 || track_specs->right_border_lost == 1){
             *state = turn;
+            beep(2,100);
             return turn;
         }
         if (!is_road_ahead(track_specs, track, 1)){
             *state = out;
+            beep(1, 400);              // 原 gpio_set_level 在 return 之后是死代码，且常拉高会与蜂鸣器状态机冲突
             return out;
         }
     }
