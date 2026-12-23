@@ -129,7 +129,7 @@ track_info scan_track(const uint8 image[MT9V03X_H][MT9V03X_W], track_info *track
             if (gap_start > 0 || j < MT9V03X_W)
             {
                 gap_width = gap_end - gap_start + 1;
-                if (gap_width > widest_gap)
+                if (gap_width > widest_gap && gap_width > 8)
                 {
                     widest_gap = gap_width;
                     track->left_border[i] = gap_start;
